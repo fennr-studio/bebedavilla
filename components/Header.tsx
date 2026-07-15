@@ -23,8 +23,8 @@ export default function Header({ tone = "light" }: { tone?: "light" | "dark" }) 
         </Link>
 
         <div className={`flex items-center gap-8 ${isDark ? "text-ink" : "text-white"}`}>
-          <button
-            onClick={() => setMenuOpen(true)}
+          <Link
+            href="/reservations"
             className="hidden items-center gap-2 text-[11px] font-semibold uppercase tracking-widest2 hover:text-coral md:flex"
           >
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
@@ -32,7 +32,7 @@ export default function Header({ tone = "light" }: { tone?: "light" | "dark" }) 
               <path d="M9 21v-6h6v6" />
             </svg>
             Reservations
-          </button>
+          </Link>
 
           <a
             href="tel:8005435465"

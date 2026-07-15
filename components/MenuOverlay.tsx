@@ -16,7 +16,7 @@ const MENU_RIGHT = [
   { label: "Meeting & Events", href: "/meetings" },
   { label: "Packages", href: "/packages" },
   { label: "Gallery", href: "/gallery" },
-  { label: "What's On", href: "/#rooms" },
+  { label: "What's On", href: "/events" },
 ];
 
 function MenuList({
@@ -86,7 +86,7 @@ export default function MenuOverlay({ onClose }: { onClose: () => void }) {
 
           <div className="flex items-center gap-8 text-white">
             <a
-              href="#rooms"
+              href="/reservations"
               onClick={onClose}
               className="hidden items-center gap-2 text-[11px] font-semibold uppercase tracking-widest2 hover:text-coral md:flex"
             >

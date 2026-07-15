@@ -12,13 +12,13 @@ const NAV_1 = [
 ];
 
 const NAV_2 = [
-  "About",
-  "Contact us",
-  "Careers",
-  "FAQs",
-  "News",
-  "Privacy policy",
-  "Sitemap",
+  { label: "About", href: "/about" },
+  { label: "Contact us", href: "/contact" },
+  { label: "Careers", href: "/contact" },
+  { label: "FAQs", href: "/contact" },
+  { label: "News", href: "/events" },
+  { label: "Privacy policy", href: "#" },
+  { label: "Sitemap", href: "/sitemap" },
 ];
 
 export const SOCIALS = [
@@ -96,10 +96,10 @@ export default function Footer() {
         <nav aria-label="Company">
           <ul className="space-y-3 text-sm text-cream/85">
             {NAV_2.map((item) => (
-              <li key={item}>
-                <a href="#" className="transition-colors hover:text-coral">
-                  {item}
-                </a>
+              <li key={item.label}>
+                <Link href={item.href} className="transition-colors hover:text-coral">
+                  {item.label}
+                </Link>
               </li>
             ))}
           </ul>
