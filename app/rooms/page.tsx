@@ -1,43 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Testimonial from "@/components/Testimonial";
 import PageEnd from "@/components/PageEnd";
+import { ROOM_DETAILS } from "@/lib/rooms";
 
 export const metadata: Metadata = {
   title: "Stay with us — VillaVista",
 };
-
-const ROOMS = [
-  {
-    name: "Premium Ocean View",
-    image:
-      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1200&auto=format&fit=crop",
-    alt: "Guest waking up to a panoramic ocean view",
-    text: "Aliquam erat volutpat aecenas a est eget justo accumsan condimentum orbi ornare malesuada sagittis",
-  },
-  {
-    name: "Poolside View",
-    image:
-      "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop",
-    alt: "Bright bedroom with chandelier and french doors",
-    text: "Nullam aliquam elit id enim sagittis ut tincidunt augue scelerisque for the ulla at metus nunc",
-  },
-  {
-    name: "Villas",
-    image:
-      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?q=80&w=1200&auto=format&fit=crop",
-    alt: "Villa living room with navy sofa and sea view",
-    text: "Curabitur eu ipsum quam feugiat lacinia aliquam anteeu facilisis eros aecenas sit amet suscipit libero.",
-  },
-  {
-    name: "Distinctive Suites",
-    image:
-      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1200&auto=format&fit=crop",
-    alt: "Warmly lit distinctive suite interior",
-    text: "Etiam a bibendum libero onec ultrices enim ac laoreet dignissim libero nulla porta risus iaculis fermentum lorem ligula",
-  },
-];
 
 export default function RoomsPage() {
   return (
@@ -58,22 +29,26 @@ export default function RoomsPage() {
 
       {/* Room cards */}
       <section className="mx-auto grid max-w-[1100px] gap-x-14 gap-y-20 px-6 py-16 md:grid-cols-2 lg:pb-28">
-        {ROOMS.map((room) => (
-          <article key={room.name} className="text-center">
-            <div className="group relative aspect-[6/5] overflow-hidden">
-              <Image
-                src={room.image}
-                alt={room.alt}
-                fill
-                sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-            </div>
-            <h2 className="mt-8 font-display text-3xl text-ink">{room.name}</h2>
-            <p className="mx-auto mt-4 max-w-md text-sm text-muted">{room.text}</p>
-            <a href="#" className="link-underline mt-6 inline-block">
+        {ROOM_DETAILS.map((room) => (
+          <article key={room.slug} className="text-center">
+            <Link href={`/rooms/${room.slug}`} className="group block">
+              <div className="relative aspect-[6/5] overflow-hidden">
+                <Image
+                  src={room.cardImage}
+                  alt={room.cardAlt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+              </div>
+              <h2 className="mt-8 font-display text-3xl text-ink transition-colors group-hover:text-coral">
+                {room.name}
+              </h2>
+            </Link>
+            <p className="mx-auto mt-4 max-w-md text-sm text-muted">{room.cardText}</p>
+            <Link href={`/rooms/${room.slug}`} className="link-underline mt-6 inline-block">
               View Room
-            </a>
+            </Link>
           </article>
         ))}
       </section>

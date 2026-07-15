@@ -86,7 +86,7 @@ export default function Rooms() {
           </ul>
 
           <a
-            href="#"
+            href="/rooms"
             className="btn-outline mt-12 border-ink/50 text-ink hover:border-coral hover:bg-coral hover:text-white"
           >
             View all rooms
