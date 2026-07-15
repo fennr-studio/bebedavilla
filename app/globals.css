@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sage: #4b5c54;
+  --sage-dark: #3d4c45;
+  --cream: #f6f2ea;
+  --ink: #3f4f48;
+  --coral: #e0847a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+/* Underlined small-caps link used for OUR STORY / LEARN MORE */
+.link-underline {
+  @apply text-[11px] font-semibold uppercase tracking-widest2 text-ink border-b border-ink/60 pb-1 transition-colors hover:text-coral hover:border-coral;
+}
+
+/* Outlined button used for BOOK NOW / VIEW ALL ROOMS etc. */
+.btn-outline {
+  @apply inline-block border px-8 py-4 text-[11px] font-semibold uppercase tracking-widest2 transition-colors;
+}
+
+/* Fade-in for full-screen overlays (menu + newsletter modal) */
+.overlay-enter {
+  animation: overlay-fade 0.25s ease-out;
+}
+
+@keyframes overlay-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+::selection {
+  background: var(--coral);
+  color: #fff;
+}
