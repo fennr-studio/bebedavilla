@@ -18,7 +18,7 @@ export default function Dining() {
         </p>
         <div className="mt-10">
           <a
-            href="#"
+            href="/dining"
             className="btn-outline border-cream/70 text-cream hover:border-coral hover:bg-coral hover:text-white"
           >
             Dine with us

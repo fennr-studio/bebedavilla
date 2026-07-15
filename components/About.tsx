@@ -15,7 +15,7 @@ export default function About() {
             getaway or an adventure-packed vacation, there&apos;s something for
             everyone at hotels around us.
           </p>
-          <a href="#" className="link-underline mt-8 inline-block">
+          <a href="/about" className="link-underline mt-8 inline-block">
             Our story
           </a>
         </div>

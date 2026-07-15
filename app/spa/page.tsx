@@ -74,7 +74,7 @@ export default function SpaPage() {
         title="VillaVista Grand Spa"
         image="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1600&auto=format&fit=crop"
         imageAlt="Two guests relaxing with cucumber eye treatments"
-        cta={{ label: "Book Now", href: "#" }}
+        cta={{ label: "Book Now", href: "/reservations" }}
       >
         <p>
           Ut vehicula justo quis est convallis venenatis. Praesent sit amet
@@ -141,7 +141,7 @@ export default function SpaPage() {
           <Accordion items={FACIALS} />
 
           <a
-            href="#"
+            href="/reservations"
             className="btn-outline mt-10 border-ink/50 text-ink hover:border-coral hover:bg-coral hover:text-white"
           >
             Book Now
@@ -205,7 +205,7 @@ export default function SpaPage() {
             <Accordion items={SPECIALS} />
           </div>
           <a
-            href="#"
+            href="/reservations"
             className="btn-outline mt-10 border-ink/50 text-ink hover:border-coral hover:bg-coral hover:text-white"
           >
             Book Now

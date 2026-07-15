@@ -41,7 +41,7 @@ export default function RoomDetailPage({
         title={room.tagline}
         image={room.heroImage}
         imageAlt={room.heroAlt}
-        cta={{ label: "Make Reservation", href: "#" }}
+        cta={{ label: "Make Reservation", href: "/reservations" }}
       >
         <p>{room.heroText}</p>
       </SplitHero>

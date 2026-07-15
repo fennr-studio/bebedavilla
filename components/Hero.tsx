@@ -14,7 +14,7 @@ export default function Hero({ header }: { header: React.ReactNode }) {
 
           <div className="mt-12">
             <a
-              href="#rooms"
+              href="/reservations"
               className="btn-outline border-cream/70 text-cream hover:border-coral hover:bg-coral hover:text-white"
             >
               Book now

@@ -72,7 +72,7 @@ export default function PackagesPage() {
             </div>
             <h2 className="mt-8 font-display text-3xl text-ink">{pkg.name}</h2>
             <p className="mx-auto mt-4 max-w-md text-sm text-muted">{pkg.text}</p>
-            <a href="#" className="link-underline mt-6 inline-block">
+            <a href="/reservations" className="link-underline mt-6 inline-block">
               Book Now
             </a>
           </article>

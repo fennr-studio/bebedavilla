@@ -27,7 +27,7 @@ export default function Spa() {
           </p>
           <div className="mt-10">
             <a
-              href="#"
+              href="/spa"
               className="btn-outline border-ink/50 text-ink hover:border-coral hover:bg-coral hover:text-white"
             >
               Discover spa

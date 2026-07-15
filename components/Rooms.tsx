@@ -1,26 +1,31 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 
 const ROOMS = [
   {
     name: "Premium Ocean View",
+    href: "/rooms/premium-ocean-view",
     image:
       "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Poolside View",
+    href: "/rooms/poolside-view",
     image:
       "https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Villas",
+    href: "/rooms/villas",
     image:
       "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?q=80&w=1200&auto=format&fit=crop",
   },
   {
     name: "Distinctive Suites",
+    href: "/rooms/distinctive-suites",
     image:
       "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200&auto=format&fit=crop",
   },
@@ -59,10 +64,10 @@ export default function Rooms() {
               const isActive = i === active;
               return (
                 <li key={room.name} className="border-b border-ink/15">
-                  <button
+                  <Link
+                    href={room.href}
                     onMouseEnter={() => setActive(i)}
                     onFocus={() => setActive(i)}
-                    onClick={() => setActive(i)}
                     className={`flex w-full items-center gap-3 py-5 text-left font-display text-2xl transition-colors ${
                       isActive ? "text-coral" : "text-ink hover:text-coral"
                     }`}
@@ -79,7 +84,7 @@ export default function Rooms() {
                       </svg>
                     </span>
                     {room.name}
-                  </button>
+                  </Link>
                 </li>
               );
             })}

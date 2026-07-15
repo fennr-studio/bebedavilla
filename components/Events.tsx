@@ -8,6 +8,7 @@ const EVENTS = [
     image:
       "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop",
     alt: "Bride and groom at an outdoor wedding",
+    href: "/weddings",
   },
   {
     eyebrow: "Meeting & Events",
@@ -16,6 +17,7 @@ const EVENTS = [
     image:
       "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop",
     alt: "Bright modern meeting lounge",
+    href: "/meetings",
   },
 ];
 
@@ -51,7 +53,7 @@ export default function Events() {
               <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-muted">
                 {event.copy}
               </p>
-              <a href="#" className="link-underline mt-6 inline-block">
+              <a href={event.href} className="link-underline mt-6 inline-block">
                 Learn more
               </a>
             </article>
