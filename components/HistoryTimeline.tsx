@@ -17,7 +17,7 @@ const ERAS: Era[] = [
     title: "Our Story Begins",
     text: "In 1905, Donec porta dignissim lacus vitae tempor. Cras blandit, diam eget vestibulum dapibus, orci libero ornare diam, et porta felis augue non lectus. Ut vitae faucibus lorem. Suspendisse potenti. Nulla porttitor consequat nulla et tristique. Aliquam congue, leo ac suscipit dapibus, ligula nunc venenatis ante, vel aliquam leo sem ut ligula.",
     image:
-      "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1467269204594-9661b134dd2b.jpg",
     alt: "Historic stone buildings beneath a wooded cliff",
   },
   {
@@ -25,7 +25,7 @@ const ERAS: Era[] = [
     title: "The First Expansion",
     text: "The east wing rises, doubling the resort's rooms and adding the arcaded courtyard that guests still cross today. Aenean non odio eleifend, efficitur metus sit amet, rhoncus felis. Donec luctus pulvinar purus a tincidunt.",
     image:
-      "https://images.unsplash.com/photo-1499678329028-101435549a4e?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1499678329028-101435549a4e.jpg",
     alt: "Coastal town with pastel facades",
   },
   {
@@ -33,7 +33,7 @@ const ERAS: Era[] = [
     title: "A Seaside Landmark",
     text: "Named a landmark of the coast, the resort becomes a fixture of the golden age of travel. Cras maximus gravida augue vel pellentesque. Proin tristique, ante et imperdiet cursus, felis magna sagittis erat.",
     image:
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1507525428034-b723cf961d3e.jpg",
     alt: "The beach at golden hour",
   },
   {
@@ -41,7 +41,7 @@ const ERAS: Era[] = [
     title: "The Grand Renovation",
     text: "A three-year restoration returns the original 1905 detailing to every public room while quietly modernizing everything behind the walls. Tincidunt bibendum risus lectus suscipit dui.",
     image:
-      "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1519167758481-83f550bb49b3.jpg",
     alt: "Restored ballroom with chandeliers",
   },
   {
@@ -49,7 +49,7 @@ const ERAS: Era[] = [
     title: "The Grand Spa Opens",
     text: "The VillaVista Grand Spa opens its doors, bringing thermal baths and botanical treatments to the coast. Nam cursus accumsan augue, at commodo dui dapibus ut. Nulla facilisi.",
     image:
-      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1544161515-4ab6ce6db874.jpg",
     alt: "Guests relaxing in the spa",
   },
   {
@@ -57,7 +57,7 @@ const ERAS: Era[] = [
     title: "A New Century",
     text: "A new generation of the founding family takes the helm, recommitting the resort to its original promise: unhurried luxury by the sea. Maecenas facilisis tristique massa.",
     image:
-      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1571896349842-33c89424de2d.jpg",
     alt: "Resort walkway lit at dusk",
   },
   {
@@ -65,7 +65,7 @@ const ERAS: Era[] = [
     title: "The Villas Open",
     text: "Twelve private villas open along the garden edge of the property, each with its own terrace and, for a lucky few, a private pool. In lacinia libero tempus molestie.",
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1600585154340-be6161a56a0c.jpg",
     alt: "Villa with private pool at dusk",
   },
   {
@@ -73,7 +73,7 @@ const ERAS: Era[] = [
     title: "Farm to Table",
     text: "The Siesta Club rebuilds its kitchen around the resort's own gardens and the morning catch, a philosophy that still shapes every menu. Fusce faucibus tortor vitae leo pretium porttitor.",
     image:
-      "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1414235077428-338989a2e8c0.jpg",
     alt: "Guests dining outdoors",
   },
   {
@@ -81,7 +81,7 @@ const ERAS: Era[] = [
     title: "Reimagined for Tomorrow",
     text: "A property-wide renewal pairs the resort's 1905 soul with a pledge to the coast that hosts it — 1% for the Planet, solar fields, and zero single-use plastics. Donec malesuada velit ac interdum faucibus.",
     image:
-      "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1573843981267-be1999ff37cd.jpg",
     alt: "Aerial view of thatched villas among palms",
   },
 ];

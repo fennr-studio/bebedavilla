@@ -62,7 +62,7 @@ export default function ContactPage() {
 
         <div className="relative aspect-[4/5] overflow-hidden md:aspect-[5/6]">
           <Image
-            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1573496359142-b8d87734a5a2.jpg"
             alt="Guest services team member smiling at the front desk"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

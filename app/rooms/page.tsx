@@ -62,7 +62,7 @@ export default function RoomsPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 py-24 md:grid-cols-2 lg:py-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1497366754035-f200968a6e72.jpg"
             alt="Accessible workspace with desk, chair and plants"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

@@ -69,7 +69,7 @@ export default function MenuOverlay({ onClose }: { onClose: () => void }) {
       {/* Left-half photo backdrop */}
       <div className="absolute inset-y-0 left-0 hidden w-1/2 lg:block">
         <Image
-          src="https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=1600&auto=format&fit=crop"
+          src="/img/photo-1582719508461-905c673771fd.jpg"
           alt=""
           fill
           className="object-cover"

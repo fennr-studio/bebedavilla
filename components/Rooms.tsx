@@ -9,25 +9,25 @@ const ROOMS = [
     name: "Premium Ocean View",
     href: "/rooms/premium-ocean-view",
     image:
-      "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1590490360182-c33d57733427.jpg",
   },
   {
     name: "Poolside View",
     href: "/rooms/poolside-view",
     image:
-      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1618773928121-c32242e63f39.jpg",
   },
   {
     name: "Villas",
     href: "/rooms/villas",
     image:
-      "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1602002418082-a4443e081dd1.jpg",
   },
   {
     name: "Distinctive Suites",
     href: "/rooms/distinctive-suites",
     image:
-      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1611892440504-42a792e24d32.jpg",
   },
 ];
 

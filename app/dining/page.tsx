@@ -13,37 +13,37 @@ export const metadata: Metadata = {
 const FOOD_SLIDES = [
   {
     image:
-      "https://images.unsplash.com/photo-1528207776546-365bb710ee93?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1528207776546-365bb710ee93.jpg",
     alt: "Stack of pancakes with strawberries and caramel",
     caption: "Cabano sandwich",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1504674900247-0877df9cc836.jpg",
     alt: "Chef-plated dishes with fresh herbs",
     caption: "Siesta plates",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1512621776951-a57141f2eefd.jpg",
     alt: "Fresh garden salad bowl",
     caption: "Garden salad",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1565299624946-b28f40a0ae38.jpg",
     alt: "Wood-fired pizza",
     caption: "Wood-fired pizza",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1467003909585-2f8a72700288?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1467003909585-2f8a72700288.jpg",
     alt: "Grilled salmon with vegetables",
     caption: "Grilled catch of the day",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1551024506-0bccd828d307.jpg",
     alt: "Signature chocolate dessert",
     caption: "Signature dessert",
   },
@@ -57,7 +57,7 @@ export default function DiningPage() {
       <SplitHero
         eyebrow="Dining"
         title="Dining at the Villa Siesta"
-        image="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop"
+        image="/img/photo-1414235077428-338989a2e8c0.jpg"
         imageAlt="Guests sharing a meal outdoors at the Villa Siesta"
         cta={{ label: "Reserve a Table", href: "#" }}
       >
@@ -116,7 +116,7 @@ export default function DiningPage() {
         </div>
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1551024709-8f23befc6f87.jpg"
             alt="Craft cocktail garnished with fresh herbs"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -129,7 +129,7 @@ export default function DiningPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden md:order-1">
           <Image
-            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1554118811-1e0d58224f24.jpg"
             alt="Siesta Grill cafe interior with wooden chairs"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

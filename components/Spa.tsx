@@ -6,7 +6,7 @@ export default function Spa() {
       <div className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 py-24 md:grid-cols-2 lg:py-32">
         <div className="relative aspect-[4/5] w-full overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1544161515-4ab6ce6db874.jpg"
             alt="Guest receiving a head massage at the VillaVista spa"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

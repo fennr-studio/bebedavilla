@@ -29,7 +29,7 @@ export default function Dining() {
       {/* Right — image */}
       <div className="relative min-h-[360px]">
         <Image
-          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1600&auto=format&fit=crop"
+          src="/img/photo-1414235077428-338989a2e8c0.jpg"
           alt="Guest enjoying dinner at a VillaVista restaurant"
           fill
           sizes="(max-width: 1024px) 100vw, 50vw"

@@ -42,37 +42,37 @@ const PACKAGES = [
 const VENUE_SLIDES = [
   {
     image:
-      "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1519167758481-83f550bb49b3.jpg",
     alt: "Elegant ballroom set for a wedding ceremony",
     caption: "Orangedale Ballroom",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1465495976277-4387d4b0b4c6.jpg",
     alt: "Outdoor garden wedding arch",
     caption: "Garden Terrace",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1522673607200-164d1b6ce486.jpg",
     alt: "Oceanfront lawn ceremony setup",
     caption: "Oceanfront Lawn",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1511795409834-ef04bbd61622.jpg",
     alt: "Reception tables with candles and florals",
     caption: "The Chapel",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1478146896981-b80fe463b330?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1478146896981-b80fe463b330.jpg",
     alt: "Wedding arch at sunset",
     caption: "Sunset Pavilion",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1519225421980-715cb0215aed.jpg",
     alt: "Grand hall with floral centerpieces",
     caption: "Grand Reception Hall",
   },
@@ -86,7 +86,7 @@ export default function WeddingsPage() {
       <SplitHero
         eyebrow="Unforgettable Occasions"
         title="Luxury resort weddings in Las Vegas"
-        image="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop"
+        image="/img/photo-1519741497674-611481863552.jpg"
         imageAlt="Couple walking across a wooden bridge in lush gardens"
         cta={{ label: "Make an Inquiry", href: "#" }}
       >
@@ -128,7 +128,7 @@ export default function WeddingsPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1464366400600-7168b8af9bc3.jpg"
             alt="Domed garden gazebo dressed for a ceremony"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -186,7 +186,7 @@ export default function WeddingsPage() {
         </div>
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1594552072238-b8a33785b261.jpg"
             alt="Bride and groom lying on a veil spread across the grass"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -201,7 +201,7 @@ export default function WeddingsPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 py-24 md:grid-cols-2 lg:py-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1555244162-803834f70033?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1555244162-803834f70033.jpg"
             alt="Chef plating catering dishes"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -250,7 +250,7 @@ export default function WeddingsPage() {
         <article className="text-center">
           <div className="group relative aspect-[6/5] overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop"
+              src="/img/photo-1511285560929-80b456fea0bc.jpg"
               alt="Newlyweds walking hand in hand at a beachside ceremony"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -269,7 +269,7 @@ export default function WeddingsPage() {
         <article className="text-center">
           <div className="group relative aspect-[6/5] overflow-hidden">
             <Image
-              src="https://images.unsplash.com/photo-1530023367847-a683933f4172?q=80&w=1200&auto=format&fit=crop"
+              src="/img/photo-1530023367847-a683933f4172.jpg"
               alt="Wedding party releasing red heart balloons"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"

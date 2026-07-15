@@ -31,7 +31,7 @@ export default function AboutPage() {
       <section className="mx-auto max-w-[1100px] px-6 py-16">
         <a href="#" className="group relative block aspect-[16/9] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1800&auto=format&fit=crop"
+            src="/img/photo-1540541338287-41700207dee6.jpg"
             alt="The resort pool lined with daybeds and umbrellas"
             fill
             sizes="(max-width: 1100px) 100vw, 1100px"
@@ -67,7 +67,7 @@ export default function AboutPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1499678329028-101435549a4e?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1499678329028-101435549a4e.jpg"
             alt="Guests strolling through the resort village"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -120,7 +120,7 @@ export default function AboutPage() {
         </div>
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1573843981267-be1999ff37cd.jpg"
             alt="Aerial view of thatched villas and a pool among palms"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

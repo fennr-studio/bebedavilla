@@ -72,7 +72,7 @@ export default function SpaPage() {
       <SplitHero
         eyebrow="Spa & Wellness"
         title="VillaVista Grand Spa"
-        image="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1600&auto=format&fit=crop"
+        image="/img/photo-1544161515-4ab6ce6db874.jpg"
         imageAlt="Two guests relaxing with cucumber eye treatments"
         cta={{ label: "Book Now", href: "/reservations" }}
       >
@@ -116,7 +116,7 @@ export default function SpaPage() {
       <section className="mx-auto grid max-w-[1100px] items-start gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden md:sticky md:top-10">
           <Image
-            src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1570172619644-dfd03ed5d881.jpg"
             alt="Hands resting in a flower petal milk bath"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -174,7 +174,7 @@ export default function SpaPage() {
         </div>
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1583417319070-4a69db38a482.jpg"
             alt="Friends in robes enjoying a group spa day"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -187,7 +187,7 @@ export default function SpaPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1608571423902-eed4a5ad8108.jpg"
             alt="Spa oils and botanicals arranged on a plate"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

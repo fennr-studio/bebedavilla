@@ -6,47 +6,47 @@ import { useState } from "react";
 const SLIDES = [
   {
     image:
-      "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1540541338287-41700207dee6.jpg",
     caption: "Welcome to the VillaVista",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1520250497591-112f2f40a3f4.jpg",
     caption: "Infinity pool at golden hour",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1507525428034-b723cf961d3e.jpg",
     caption: "Steps from the shoreline",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1582719508461-905c673771fd?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1582719508461-905c673771fd.jpg",
     caption: "Suites with a view",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1571003123894-1f0594d2b5d9.jpg",
     caption: "Private cabanas",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1544551763-46a013bb70d5.jpg",
     caption: "Days on the water",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1445019980597-93fa8acb246c.jpg",
     caption: "Garden pathways",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1522798514-97ceb8c4f1c8.jpg",
     caption: "Evenings by the fire",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=1920&auto=format&fit=crop",
+      "/img/photo-1519046904884-53103b34b206.jpg",
     caption: "The beach at dawn",
   },
 ];

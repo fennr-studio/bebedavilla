@@ -12,28 +12,28 @@ const PACKAGES = [
   {
     name: "Food & Beverage Credit Package",
     image:
-      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1504674900247-0877df9cc836.jpg",
     alt: "Plated dishes with fresh herbs and chilies",
     text: "Lorem ipsum dolor sit amet consectetur adipiscing elitenean tristique tempor non finibus magna rutrum eget.",
   },
   {
     name: "Spa Credit Package",
     image:
-      "https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1540555700478-4be289fbecef.jpg",
     alt: "Guest in a robe enjoying tea at the spa",
     text: "Cras suscipit velit risus et tristique metus sodales nontiam luctus vel ante non faucibus.",
   },
   {
     name: "Girls Getaway",
     image:
-      "https://images.unsplash.com/photo-1523301343968-6a6ebf63c672?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1523301343968-6a6ebf63c672.jpg",
     alt: "Friends toasting drinks by the pool",
     text: "Fusce porta nec magna sit amet ultrices enean in neque sed libero condimentum iaculis.",
   },
   {
     name: "Stay Longer, Save More",
     image:
-      "https://images.unsplash.com/photo-1516997121675-4c2d1684aa3e?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1516997121675-4c2d1684aa3e.jpg",
     alt: "Couple relaxing with wine in a lounge",
     text: "Nulla tellus dolor convallis vitae nunc non efficitur venenatis metus duis at tristique lectus.",
   },

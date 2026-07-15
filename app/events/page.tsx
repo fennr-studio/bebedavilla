@@ -12,14 +12,14 @@ const FEATURED = [
   {
     name: "Rum Society",
     image:
-      "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1514362545857-3bc16c4c7d1b.jpg",
     alt: "Old fashioned cocktail with an orange twist",
     text: "Duis eget hendrerit nisl. Cras aliquam ante eu mollis auctor. Cras congue congue sapien, sit amet placerat neque commodo sed",
   },
   {
     name: "Bar Cart Series",
     image:
-      "https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1543007630-9710e4a00a20.jpg",
     alt: "Friends dancing at an evening party",
     text: "Ut vehicula justo quis est convallis venenatis. Praesent sit amet fringilla tortor, eget vestibulum velit. Etiam eget dapibus lacus.",
   },
@@ -30,7 +30,7 @@ const WEEKLY = [
     schedule: "Every Wednesday | 5pm-10pm",
     name: "Juego Wednesday - Game Night",
     image:
-      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1530103862676-de8c9debad1d.jpg",
     alt: "Colorful paper lanterns strung over a courtyard at night",
     text: "Duis laoreet elit nisl, eget mattis est vulputate quis. Integer lobortis neque et suscipit ultrices. Quisque blandit leo sed lectus tristique euismod.",
   },
@@ -38,7 +38,7 @@ const WEEKLY = [
     schedule: "Every Thursday | 5pm-9pm",
     name: "The VillaVista Live",
     image:
-      "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1517248135467-4c7edcad34c4.jpg",
     alt: "Elegant restaurant dining room set for the evening",
     text: "Duis eget hendrerit nisl. Cras aliquam ante eu mollis auctor. Cras congue congue sapien, sit amet placerat neque commodo sed. Praesent mattis placerat nulla, sit amet ultrices tortor tristique ut.",
   },
@@ -46,7 +46,7 @@ const WEEKLY = [
     schedule: "Every Friday at dusk",
     name: "Havana Nights",
     image:
-      "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1470337458703-46ad1756a187.jpg",
     alt: "Guest enjoying a glass of wine in a candlelit lounge",
     text: "Donec non mollis felis. Pellentesque pretium eros libero, ut porta nibh ullamcorper eget. Aenean et aliquam orci. Nam placerat posuere molestie.",
   },
@@ -54,7 +54,7 @@ const WEEKLY = [
     schedule: "Every Friday & Saturday | 6pm-10pm",
     name: "Salt River Shellac Society",
     image:
-      "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1470225620780-dba8ba36b745.jpg",
     alt: "DJ mixing records on a turntable",
     text: "Ut vehicula justo quis est convallis venenat raesent sit amet fringilla tortor, eget vestibulum velit. Etiam eget dapibus lacus. Mauris placerat ligula quis quam tincidunt iaculis.",
   },
@@ -62,7 +62,7 @@ const WEEKLY = [
     schedule: "Every Sunday | 10am-2pm",
     name: "The VillaVista Season",
     image:
-      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1512621776951-a57141f2eefd.jpg",
     alt: "Fresh seasonal brunch plate with soft eggs",
     text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce faucibus tortor vitae leo pretium porttitor. Donec malesuada velit ac interdum faucibus.",
   },

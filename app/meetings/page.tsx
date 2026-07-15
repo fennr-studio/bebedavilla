@@ -13,37 +13,37 @@ export const metadata: Metadata = {
 const EVENT_SLIDES = [
   {
     image:
-      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1571896349842-33c89424de2d.jpg",
     alt: "Guests gathered around the pool at golden hour",
     caption: "Pool view",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1519671482749-fd09be7ccebf.jpg",
     alt: "Courtyard with string lights at dusk",
     caption: "String-light courtyard",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1533777857889-4be7c70b33f7.jpg",
     alt: "Waterside terrace restaurant at dusk",
     caption: "Terrace at dusk",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1431540015161-0bf868a2d407.jpg",
     alt: "Executive boardroom with glass walls",
     caption: "Boardroom",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1507525428034-b723cf961d3e.jpg",
     alt: "Beachside event space",
     caption: "Beachside reception",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1800&auto=format&fit=crop",
+      "/img/photo-1470337458703-46ad1756a187.jpg",
     alt: "Garden gathering with drinks",
     caption: "Garden gathering",
   },
@@ -57,7 +57,7 @@ export default function MeetingsPage() {
       <SplitHero
         eyebrow="Meetings & Events"
         title="The premium meeting destination in Las Vegas"
-        image="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1600&auto=format&fit=crop"
+        image="/img/photo-1552664730-d307ca884978.jpg"
         imageAlt="Colleagues collaborating in a bright meeting room"
         cta={{ label: "Request Proposal", href: "#" }}
       >
@@ -92,7 +92,7 @@ export default function MeetingsPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1497366811353-6870744d04b2.jpg"
             alt="Light-filled venue with staircase and plants"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -160,7 +160,7 @@ export default function MeetingsPage() {
         </div>
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1497366216548-37526070297c.jpg"
             alt="Modern lounge meeting space with skyline view"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -173,7 +173,7 @@ export default function MeetingsPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1529156069898-49953e39b3ac.jpg"
             alt="Friends gathered around an outdoor table with wine"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
@@ -229,7 +229,7 @@ export default function MeetingsPage() {
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden">
           <Image
-            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop"
+            src="/img/photo-1501785888041-af3ef285b470.jpg"
             alt="River winding through a mountain canyon"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"

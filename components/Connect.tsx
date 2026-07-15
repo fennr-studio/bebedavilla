@@ -6,42 +6,42 @@ import { useEffect, useReducer, useRef, useState } from "react";
 const POSTS = [
   {
     image:
-      "https://images.unsplash.com/photo-1522056615691-da7b8106c665?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1522056615691-da7b8106c665.jpg",
     alt: "Snowboarder mid-air against a blue sky",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1502680390469-be75c86b636f.jpg",
     alt: "Surfer sitting on a board in clear water",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1602002418082-a4443e081dd1.jpg",
     alt: "Family enjoying the beach together",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1540541338287-41700207dee6?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1540541338287-41700207dee6.jpg",
     alt: "Resort pool by the sea",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1476514525535-07fb3b4ae5f1.jpg",
     alt: "Canoe on turquoise water",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1507525428034-b723cf961d3e.jpg",
     alt: "Beach at golden hour",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1523301343968-6a6ebf63c672?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1523301343968-6a6ebf63c672.jpg",
     alt: "Friends toasting drinks by the pool",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=900&auto=format&fit=crop",
+      "/img/photo-1544551763-46a013bb70d5.jpg",
     alt: "Kayaking over clear water",
   },
 ];

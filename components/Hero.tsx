@@ -34,7 +34,7 @@ export default function Hero({ header }: { header: React.ReactNode }) {
         {/* Right — image */}
         <div className="relative min-h-[320px]">
           <Image
-            src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1600&auto=format&fit=crop"
+            src="/img/photo-1571896349842-33c89424de2d.jpg"
             alt="VillaVista resort walkway lit at dusk"
             fill
             priority

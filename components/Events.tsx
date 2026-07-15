@@ -6,7 +6,7 @@ const EVENTS = [
     title: "A history of romance",
     copy: "You have dreamt of a perfect wedding day with romance, enchantment, and breathtaking beauty abound.",
     image:
-      "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1519741497674-611481863552.jpg",
     alt: "Bride and groom at an outdoor wedding",
     href: "/weddings",
   },
@@ -15,7 +15,7 @@ const EVENTS = [
     title: "Gather together",
     copy: "Grand ballrooms to professional and unique meeting rooms ideal for large and small gatherings.",
     image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1200&auto=format&fit=crop",
+      "/img/photo-1497366754035-f200968a6e72.jpg",
     alt: "Bright modern meeting lounge",
     href: "/meetings",
   },
