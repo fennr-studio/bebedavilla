@@ -2,26 +2,46 @@
 
 import { useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import Logo from "@/components/Logo";
 import { SOCIALS } from "@/components/Footer";
 
-const MENU_LEFT = ["Stay", "Eat & Drink", "Spa & Wellness", "Weddings"];
-const MENU_RIGHT = ["Meeting & Events", "Packages", "Gallery", "What's On"];
+const MENU_LEFT = [
+  { label: "Stay", href: "/rooms" },
+  { label: "Eat & Drink", href: "/dining" },
+  { label: "Spa & Wellness", href: "/spa" },
+  { label: "Weddings", href: "/weddings" },
+];
+const MENU_RIGHT = [
+  { label: "Meeting & Events", href: "/meetings" },
+  { label: "Packages", href: "/packages" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "What's On", href: "/#rooms" },
+];
 
-function MenuList({ items, startAt }: { items: string[]; startAt: number }) {
+function MenuList({
+  items,
+  startAt,
+  onClose,
+}: {
+  items: { label: string; href: string }[];
+  startAt: number;
+  onClose: () => void;
+}) {
   return (
     <ul className="space-y-8">
       {items.map((item, i) => (
-        <li key={item} className="flex items-baseline gap-5">
+        <li key={item.label} className="flex items-baseline gap-5">
           <span className="text-xs text-cream/50">
             {String(startAt + i).padStart(2, "0")}
           </span>
-          <a
-            href="#"
+          <Link
+            href={item.href}
+            onClick={onClose}
             className="font-display text-3xl text-white transition-colors hover:text-coral sm:text-4xl"
           >
-            {item}
-          </a>
+            {item.label}
+          </Link>
         </li>
       ))}
     </ul>
@@ -102,7 +122,7 @@ export default function MenuOverlay({ onClose }: { onClose: () => void }) {
         {/* Menu columns */}
         <div className="mx-auto grid w-full max-w-[1400px] flex-1 gap-16 px-6 pb-16 pt-12 md:grid-cols-2 lg:px-12 lg:pt-20">
           <div className="flex flex-col justify-between gap-16 lg:pl-[32%]">
-            <MenuList items={MENU_LEFT} startAt={1} />
+            <MenuList items={MENU_LEFT} startAt={1} onClose={onClose} />
 
             <div className="text-sm text-cream/90">
               <p className="font-semibold text-white">Find us</p>
@@ -121,7 +141,7 @@ export default function MenuOverlay({ onClose }: { onClose: () => void }) {
           </div>
 
           <div className="flex flex-col justify-between gap-16 lg:pl-[16%]">
-            <MenuList items={MENU_RIGHT} startAt={5} />
+            <MenuList items={MENU_RIGHT} startAt={5} onClose={onClose} />
 
             <div>
               <div className="flex flex-wrap gap-x-10 gap-y-4 text-sm">

@@ -1,20 +1,28 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import Logo from "@/components/Logo";
 import MenuOverlay from "@/components/MenuOverlay";
 
-export default function Header() {
+export default function Header({ tone = "light" }: { tone?: "light" | "dark" }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const isDark = tone === "dark";
 
   return (
-    <header className="absolute inset-x-0 top-0 z-20">
+    <header
+      className={
+        isDark
+          ? "relative z-20 bg-cream"
+          : "absolute inset-x-0 top-0 z-20"
+      }
+    >
       <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-6 lg:px-12">
-        <a href="#" aria-label="VillaVista home">
-          <Logo />
-        </a>
+        <Link href="/" aria-label="VillaVista home">
+          <Logo light={!isDark} />
+        </Link>
 
-        <div className="flex items-center gap-8 text-white">
+        <div className={`flex items-center gap-8 ${isDark ? "text-ink" : "text-white"}`}>
           <button
             onClick={() => setMenuOpen(true)}
             className="hidden items-center gap-2 text-[11px] font-semibold uppercase tracking-widest2 hover:text-coral md:flex"
@@ -41,9 +49,9 @@ export default function Header() {
             aria-label="Open menu"
             className="group flex h-10 w-10 flex-col items-end justify-center gap-1.5"
           >
-            <span className="h-px w-7 bg-white transition-all group-hover:w-5" />
-            <span className="h-px w-7 bg-white" />
-            <span className="h-px w-5 bg-white transition-all group-hover:w-7" />
+            <span className="h-px w-7 bg-current transition-all group-hover:w-5" />
+            <span className="h-px w-7 bg-current" />
+            <span className="h-px w-5 bg-current transition-all group-hover:w-7" />
           </button>
         </div>
       </div>

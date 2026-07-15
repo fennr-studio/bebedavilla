@@ -1,13 +1,14 @@
+import Link from "next/link";
 import Logo from "@/components/Logo";
 
 const NAV_1 = [
-  "Rooms",
-  "Dining",
-  "Spa & Wellness",
-  "Weddings",
-  "Meetings & Events",
-  "Packages",
-  "Gallery",
+  { label: "Rooms", href: "/rooms" },
+  { label: "Dining", href: "/dining" },
+  { label: "Spa & Wellness", href: "/spa" },
+  { label: "Weddings", href: "/weddings" },
+  { label: "Meetings & Events", href: "/meetings" },
+  { label: "Packages", href: "/packages" },
+  { label: "Gallery", href: "/gallery" },
 ];
 
 const NAV_2 = [
@@ -83,10 +84,10 @@ export default function Footer() {
         <nav aria-label="Explore">
           <ul className="space-y-3 text-sm text-cream/85">
             {NAV_1.map((item) => (
-              <li key={item}>
-                <a href="#" className="transition-colors hover:text-coral">
-                  {item}
-                </a>
+              <li key={item.label}>
+                <Link href={item.href} className="transition-colors hover:text-coral">
+                  {item.label}
+                </Link>
               </li>
             ))}
           </ul>
