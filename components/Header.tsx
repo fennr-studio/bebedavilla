@@ -18,7 +18,7 @@ export default function Header({ tone = "light" }: { tone?: "light" | "dark" }) 
       }
     >
       <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-6 lg:px-12">
-        <Link href="/" aria-label="VillaVista home">
+        <Link href="/" aria-label="Mere Bebe Da Villa home">
           <Logo light={!isDark} />
         </Link>
 
@@ -34,14 +34,15 @@ export default function Header({ tone = "light" }: { tone?: "light" | "dark" }) 
             Reservations
           </Link>
 
+          {/* TODO: replace with the villa's real booking phone number */}
           <a
-            href="tel:8005435465"
+            href="tel:+91XXXXXXXXXX"
             className="hidden items-center gap-2 text-[11px] font-semibold tracking-widest2 hover:text-coral sm:flex"
           >
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M6.6 10.8a15.7 15.7 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z" />
             </svg>
-            800 543 5465
+            +91 XXXXX XXXXX
           </a>
 
           <button

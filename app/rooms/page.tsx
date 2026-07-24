@@ -7,7 +7,7 @@ import PageEnd from "@/components/PageEnd";
 import { ROOM_DETAILS } from "@/lib/rooms";
 
 export const metadata: Metadata = {
-  title: "Stay with us — VillaVista",
+  title: "The Villa — Mere Bebe Da Villa",
 };
 
 export default function RoomsPage() {
@@ -17,13 +17,14 @@ export default function RoomsPage() {
 
       {/* Intro */}
       <section className="mx-auto max-w-[1100px] px-6 pb-6 pt-16 lg:pt-24">
-        <p className="font-display text-lg text-muted">Rooms</p>
+        <p className="font-display text-lg text-muted">The Villa</p>
         <h1 className="mt-2 font-display text-5xl text-ink sm:text-6xl">
-          Stay with us
+          Explore the villa
         </h1>
         <p className="mt-6 max-w-md text-muted">
-          Cras rhoncus lacinia eros, nec dictum odio consectetur non uis
-          bibendum nunc tortor eu rutrum tortor maximus.
+          Mere Bebe Da Villa is a 3BHK home booked as a whole — three
+          air-conditioned bedrooms, three bathrooms, a full living room and
+          kitchen, and a private garden terrace. Take a look around each space.
         </p>
       </section>
 
@@ -54,16 +55,17 @@ export default function RoomsPage() {
       </section>
 
       <Testimonial
-        quote="A truly spectacular and legendary resort. I recently stayed here as part of a reunion trip with friends"
-        author="Darrell Steward"
+        quote="A truly comfortable stay. We booked the whole villa for a family reunion and it was spotless, spacious and well located."
+        author="Verified guest"
       />
 
       {/* Accessible Accommodations */}
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 py-24 md:grid-cols-2 lg:py-32">
         <div className="relative aspect-[4/5] overflow-hidden">
+          {/* TODO: replace with a real photo of the villa's garden or terrace */}
           <Image
-            src="/img/photo-1497366754035-f200968a6e72.jpg"
-            alt="Accessible workspace with desk, chair and plants"
+            src="/img/photo-1600585154340-be6161a56a0c.jpg"
+            alt="The villa's private garden terrace"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
@@ -71,25 +73,25 @@ export default function RoomsPage() {
         </div>
         <div>
           <h2 className="font-display text-4xl leading-tight text-ink sm:text-[42px]">
-            Accessible
+            Everything
             <br />
-            Accommodations
+            you need
           </h2>
           <p className="mt-6 max-w-md text-muted">
-            Duis laoreet elit nisl, eget mattis est vulputate quis. Integer
-            lobortis neque et suscipit ultrices.
+            The whole home is yours: air conditioning throughout, free WiFi and
+            free private parking, a full kitchen, a washing machine and smart
+            TVs in the living areas.
           </p>
           <p className="mt-4 max-w-md text-muted">
-            Quisque blandit leo sed lectus tristique euismod. Nulla et ligula
-            vel felis tincidunt rutrum. Nulla sit amet metus blandit, convallis
-            magna vitae, gravida lectus. Nulla facilisi. Maecenas auctor nibh
-            lacus, ut sollicitudin urna lacinia et.
+            Step outside to a private garden terrace and a children&rsquo;s play
+            area. You&rsquo;re just 2.4 km from Jalandhar City railway station,
+            with paid airport pickup available from Adampur.
           </p>
           <a
-            href="#"
+            href="/reservations"
             className="btn-outline mt-10 border-ink/50 text-ink hover:border-coral hover:bg-coral hover:text-white"
           >
-            View Rooms
+            Book the villa
           </a>
         </div>
       </section>

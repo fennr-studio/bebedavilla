@@ -4,8 +4,8 @@ import { useMemo, useState } from "react";
 import { ROOM_DETAILS } from "@/lib/rooms";
 
 const VALID_COUPONS: Record<string, string> = {
-  SIESTA30: "30% off your stay",
-  VILLA10: "10% off villas",
+  BEBE30: "30% off your stay",
+  VILLA10: "10% off your booking",
 };
 
 const inputClass =
@@ -130,7 +130,7 @@ export default function ReservationForm() {
               type="text"
               value={coupon}
               onChange={(e) => setCoupon(e.target.value)}
-              placeholder="e.g. SIESTA30"
+              placeholder="e.g. BEBE30"
               className={`${inputClass} uppercase`}
             />
             {couponState === "valid" && (
@@ -150,7 +150,7 @@ export default function ReservationForm() {
                     <path d="M1 1l8 8M9 1L1 9" />
                   </svg>
                 </span>
-                We don&rsquo;t recognize that code &mdash; try SIESTA30
+                We don&rsquo;t recognize that code &mdash; try BEBE30
               </p>
             )}
           </div>
@@ -165,9 +165,8 @@ export default function ReservationForm() {
 
         {result === "ok" && (
           <p className="mt-6 max-w-md text-sm text-sage">
-            Good news &mdash; {room} is available for your dates. Our
-            reservations team will hold it for 24 hours; call 800 543 5465 to
-            confirm.
+            Good news &mdash; the {room} is available for your dates. We&rsquo;ll
+            hold the villa for 24 hours; call +91 XXXXX XXXXX to confirm.
           </p>
         )}
         {result === "error" && (

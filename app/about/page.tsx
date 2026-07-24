@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Header from "@/components/Header";
-import HistoryTimeline from "@/components/HistoryTimeline";
 import Testimonial from "@/components/Testimonial";
 import PageEnd from "@/components/PageEnd";
 
 export const metadata: Metadata = {
-  title: "About — VillaVista",
+  title: "About — Mere Bebe Da Villa",
 };
 
 export default function AboutPage() {
@@ -18,57 +17,54 @@ export default function AboutPage() {
       <section className="mx-auto max-w-[1100px] px-6 pb-6 pt-16 lg:pt-24">
         <p className="font-display text-lg text-muted">About</p>
         <h1 className="mt-2 font-display text-5xl text-ink sm:text-6xl">
-          About VillaVista
+          About Mere Bebe Da Villa
         </h1>
-        <p className="mt-6 max-w-md text-muted">
-          Lorem ipsum dolor sit amet consectetur adipiscing elited sollici
-          tudin vulputate turpis nec dignissim purus malesuada inuis dapibus
-          massa diam ut varius nulla ultrices quis.
+        <p className="mt-6 max-w-xl text-muted">
+          Mere Bebe Da Villa is a recently renovated, fully air-conditioned 3BHK
+          luxury villa in Gopal Nagar, Jalandhar. Book the whole home to
+          yourselves &mdash; three bedrooms, three bathrooms, a spacious living
+          room and a full kitchen &mdash; and enjoy the comfort of a private
+          house with the ease of a hotel.
         </p>
       </section>
 
-      {/* Video */}
+      {/* Feature image */}
       <section className="mx-auto max-w-[1100px] px-6 py-16">
-        <a href="#" className="group relative block aspect-[16/9] overflow-hidden">
+        {/* TODO: replace with a real photo or video tour of the villa */}
+        <div className="relative block aspect-[16/9] overflow-hidden">
           <Image
-            src="/img/photo-1540541338287-41700207dee6.jpg"
-            alt="The resort pool lined with daybeds and umbrellas"
+            src="/img/photo-1493809842364-78817add7ffb.jpg"
+            alt="The living room at Mere Bebe Da Villa"
             fill
             sizes="(max-width: 1100px) 100vw, 1100px"
-            className="object-cover transition-transform duration-700 group-hover:scale-[1.02]"
+            className="object-cover"
           />
-          <span className="absolute inset-0 flex items-center justify-center">
-            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white/85 text-ink transition-colors group-hover:bg-coral group-hover:text-white">
-              <svg width="14" height="16" viewBox="0 0 10 12" fill="currentColor" aria-hidden="true">
-                <path d="M0 0l10 6-10 6z" />
-              </svg>
-            </span>
-          </span>
-        </a>
+        </div>
       </section>
 
-      {/* Preserved for history */}
+      {/* A home away from home */}
       <section className="mx-auto grid max-w-[1100px] gap-10 px-6 py-16 md:grid-cols-2 lg:py-24">
         <h2 className="font-display text-4xl leading-tight text-ink sm:text-[42px]">
-          Preserved for
+          A home away
           <br />
-          history
+          from home
         </h2>
         <p className="self-center text-muted">
-          Aenean non odio eleifend, efficitur metus sit amet, rhoncus felis.
-          Donec luctus pulvinar purus a tincidunt. Cras maximus gravida augue
-          vel pellentesque. Proin tristique, ante et imperdiet cursus, felis
-          magna sagittis erat, tincidunt bibendum risus lectus suscipit dui.
-          Nam cursus accumsan augue, at commodo dui dapibus ut. Nulla facilisi.
+          Whether you&rsquo;re visiting family, in town for a wedding, or simply
+          want more space than a hotel room can offer, the villa gives your
+          group its own private base. Everyone gets a bedroom, the kitchen is
+          yours to cook in, and the garden terrace is the perfect place to wind
+          down at the end of the day.
         </p>
       </section>
 
-      {/* What sets us apart */}
+      {/* What makes it special */}
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div className="relative aspect-[4/5] overflow-hidden">
+          {/* TODO: replace with a real photo of the villa */}
           <Image
-            src="/img/photo-1499678329028-101435549a4e.jpg"
-            alt="Guests strolling through the resort village"
+            src="/img/photo-1600585154340-be6161a56a0c.jpg"
+            alt="The villa's private garden terrace"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
@@ -76,52 +72,52 @@ export default function AboutPage() {
         </div>
         <div>
           <h2 className="font-display text-4xl text-ink sm:text-[42px]">
-            What sets us apart
+            What makes it special
           </h2>
           <p className="mt-6 max-w-md text-muted">
-            Donec porta dignissim lacus vitae tempor. Cras blandit, diam eget
-            vestibulum dapibus, orci libero ornare diam, et porta felis augue
-            non lectus.
+            Thoughtfully renovated and kept spotless, the villa comes with
+            everything a family or group needs for a comfortable stay:
           </p>
           <ul className="mt-6 max-w-md list-disc space-y-2 pl-5 text-sm text-muted">
-            <li>Team building events</li>
-            <li>Corporate and executive retreats</li>
-            <li>Board &amp; Shareholder meetings</li>
-            <li>Educational workshops</li>
-            <li>Sales meetings</li>
-            <li>Presentations</li>
+            <li>Air conditioning throughout &amp; free high-speed WiFi</li>
+            <li>Fully equipped kitchen and a washing machine</li>
+            <li>Private garden terrace and balcony</li>
+            <li>Children&rsquo;s play area</li>
+            <li>Free private parking on-site</li>
+            <li>2.4 km from Jalandhar City railway station</li>
           </ul>
           <a
-            href="#"
+            href="/reservations"
             className="btn-outline mt-10 border-ink/50 text-ink hover:border-coral hover:bg-coral hover:text-white"
           >
-            Make Reservation
+            Book the villa
           </a>
         </div>
       </section>
 
-      {/* Naturally Grand */}
+      {/* Where you'll be */}
       <section className="mx-auto grid max-w-[1100px] items-center gap-14 px-6 pb-24 md:grid-cols-2 lg:pb-32">
         <div>
           <h2 className="font-display text-4xl text-ink sm:text-[42px]">
-            Naturally Grand
+            Where you&rsquo;ll be
           </h2>
           <p className="mt-6 max-w-md text-muted">
-            Aenean non odio eleifend, efficitur metus sit amet, rhoncus felis.
-            Donec luctus pulvinar purus a tincidunt. Cras maximus gravida augue
-            vel pellentesque.
+            The villa sits in Gopal Nagar, a quiet, well-connected residential
+            area of Jalandhar, right by Ravidas Mandir. You&rsquo;re close to
+            markets, restaurants and the city centre, yet tucked away from the
+            noise.
           </p>
           <p className="mt-4 max-w-md text-muted">
-            Proin tristique, ante et imperdiet cursus, felis magna sagittis
-            erat, tincidunt bibendum risus lectus suscipit dui. Nam cursus
-            accumsan augue, at commodo dui dapibus ut. Nulla facilisi. Maecenas
-            facilisis tristique massa, in lacinia libero tempus molestie.
+            It&rsquo;s just 2.4 km from Jalandhar City railway station and about
+            20 km from Adampur Airport, with paid airport pickup available on
+            request &mdash; so arriving and getting around is simple.
           </p>
         </div>
         <div className="relative aspect-[4/5] overflow-hidden">
+          {/* TODO: replace with a real photo of the villa or neighbourhood */}
           <Image
-            src="/img/photo-1573843981267-be1999ff37cd.jpg"
-            alt="Aerial view of thatched villas and a pool among palms"
+            src="/img/photo-1571896349842-33c89424de2d.jpg"
+            alt="The villa in its quiet Gopal Nagar neighbourhood"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
@@ -129,11 +125,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <HistoryTimeline />
-
       <Testimonial
-        quote="The relaxed and sophisticated ambiance allowed me to melt into this treatment of royalty."
-        author="Bessie Cooper"
+        quote="It felt just like home &mdash; clean, spacious and in a great location. The whole family had room to relax."
+        author="Verified guest"
       />
 
       <PageEnd />

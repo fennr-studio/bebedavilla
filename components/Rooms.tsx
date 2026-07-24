@@ -4,28 +4,29 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
+// NOTE: images below are still placeholders — swap for real photos of the villa.
 const ROOMS = [
   {
-    name: "Premium Ocean View",
-    href: "/rooms/premium-ocean-view",
+    name: "Master Bedroom",
+    href: "/rooms",
     image:
       "/img/photo-1590490360182-c33d57733427.jpg",
   },
   {
-    name: "Poolside View",
-    href: "/rooms/poolside-view",
+    name: "Second Bedroom",
+    href: "/rooms",
     image:
       "/img/photo-1618773928121-c32242e63f39.jpg",
   },
   {
-    name: "Villas",
-    href: "/rooms/villas",
+    name: "Third Bedroom",
+    href: "/rooms",
     image:
       "/img/photo-1602002418082-a4443e081dd1.jpg",
   },
   {
-    name: "Distinctive Suites",
-    href: "/rooms/distinctive-suites",
+    name: "Living Room & Kitchen",
+    href: "/rooms",
     image:
       "/img/photo-1611892440504-42a792e24d32.jpg",
   },
@@ -51,12 +52,13 @@ export default function Rooms() {
 
         {/* Content */}
         <div>
-          <p className="font-display text-lg text-muted">Rooms</p>
+          <p className="font-display text-lg text-muted">The Villa</p>
           <h2 className="mt-2 font-display text-4xl text-ink sm:text-[42px]">
-            Stay with us
+            Room to make yourself at home
           </h2>
           <p className="mt-5 max-w-sm text-muted">
-            A stay at a hotel can be a truly unforgettable experience
+            Three private bedrooms, three bathrooms, a full living room and a
+            complete kitchen — the entire home is yours.
           </p>
 
           <ul className="mt-10 border-t border-ink/15">
@@ -94,7 +96,7 @@ export default function Rooms() {
             href="/rooms"
             className="btn-outline mt-12 border-ink/50 text-ink hover:border-coral hover:bg-coral hover:text-white"
           >
-            View all rooms
+            See the whole villa
           </a>
         </div>
       </div>

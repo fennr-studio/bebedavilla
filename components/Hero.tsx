@@ -9,7 +9,7 @@ export default function Hero({ header }: { header: React.ReactNode }) {
         {/* Left — sage panel */}
         <div className="flex flex-col justify-center bg-sage px-6 pb-16 pt-32 lg:px-12 xl:pl-28">
           <h1 className="max-w-xl font-display text-5xl leading-[1.1] text-cream sm:text-6xl xl:text-7xl">
-            Enjoy a luxury experience and best moment
+            A private 3BHK luxury villa in the heart of Jalandhar
           </h1>
 
           <div className="mt-12">
@@ -35,7 +35,7 @@ export default function Hero({ header }: { header: React.ReactNode }) {
         <div className="relative min-h-[320px]">
           <Image
             src="/img/photo-1571896349842-33c89424de2d.jpg"
-            alt="VillaVista resort walkway lit at dusk"
+            alt="Mere Bebe Da Villa entrance lit in the evening"
             fill
             priority
             sizes="(max-width: 1024px) 100vw, 50vw"

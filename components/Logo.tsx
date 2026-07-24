@@ -13,9 +13,9 @@ export default function Logo({ light = true }: { light?: boolean }) {
         <path d="M1 28h32" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
       </svg>
       <span className="leading-none">
-        <span className="block font-display text-xl tracking-wide">VillaVista</span>
+        <span className="block font-display text-xl tracking-wide">Mere Bebe Da Villa</span>
         <span className="mt-1 block text-[8px] font-medium uppercase tracking-[0.32em]">
-          Premium Resort Beach
+          3BHK Luxury Villa · Jalandhar
         </span>
       </span>
     </span>

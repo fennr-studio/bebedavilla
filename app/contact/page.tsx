@@ -3,10 +3,9 @@ import Image from "next/image";
 import Header from "@/components/Header";
 import Newsletter from "@/components/Newsletter";
 import Footer from "@/components/Footer";
-import OurHotels from "@/components/OurHotels";
 
 export const metadata: Metadata = {
-  title: "Contact Us — VillaVista",
+  title: "Contact Us — Mere Bebe Da Villa",
 };
 
 export default function ContactPage() {
@@ -29,41 +28,40 @@ export default function ContactPage() {
           </p>
 
           <h2 className="mt-12 font-display text-2xl text-ink">
-            The VillaVista Beach Resort
+            Mere Bebe Da Villa
           </h2>
           <p className="mt-3 max-w-md text-sm text-muted">
-            The VillaVista resort, 4 Carriellen Lane, Las Vegas, NV, 89110
+            N-556, Gopal Nagar (near Ravidas Mandir), Jalandhar, Punjab 144001
             <br />
-            United States
+            India
+            <br />
+            2.4 km from Jalandhar City Railway Station · 20 km from Adampur
+            Airport (paid pickup available on request)
           </p>
 
           <h2 className="mt-12 font-display text-2xl text-ink">
-            For Reservations please call:
+            For bookings please call:
           </h2>
           <div className="mt-4 space-y-4 text-sm">
             <div>
-              <p className="text-muted">Telephone:</p>
-              <a href="tel:8005438544" className="mt-0.5 block text-ink hover:text-coral">
-                800 543 8544
+              {/* TODO: replace with the villa's real booking phone number */}
+              <p className="text-muted">Phone / WhatsApp:</p>
+              <a href="tel:+91XXXXXXXXXX" className="mt-0.5 block text-ink hover:text-coral">
+                +91 XXXXX XXXXX
               </a>
             </div>
             <div>
-              <p className="text-muted">Telephone:</p>
-              <a href="tel:4805439843" className="mt-0.5 block text-ink hover:text-coral">
-                480 543 9843
-              </a>
-            </div>
-            <div>
-              <p className="text-muted">Fax:</p>
-              <p className="mt-0.5 text-ink">800 543 6543</p>
+              <p className="text-muted">Check-in / Check-out:</p>
+              <p className="mt-0.5 text-ink">From 1:00 PM · until 11:00 AM</p>
             </div>
           </div>
         </div>
 
         <div className="relative aspect-[4/5] overflow-hidden md:aspect-[5/6]">
+          {/* TODO: replace with a real photo of the villa exterior/entrance */}
           <Image
             src="/img/photo-1573496359142-b8d87734a5a2.jpg"
-            alt="Guest services team member smiling at the front desk"
+            alt="The entrance to Mere Bebe Da Villa"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
@@ -73,7 +71,6 @@ export default function ContactPage() {
 
       <Newsletter />
       <Footer />
-      <OurHotels />
     </main>
   );
 }

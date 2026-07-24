@@ -3,51 +3,52 @@
 import Image from "next/image";
 import { useState } from "react";
 
+// NOTE: images below are still placeholders — swap for real photos of the villa.
 const SLIDES = [
   {
     image:
       "/img/photo-1540541338287-41700207dee6.jpg",
-    caption: "Welcome to the VillaVista",
+    caption: "Welcome to Mere Bebe Da Villa",
   },
   {
     image:
       "/img/photo-1520250497591-112f2f40a3f4.jpg",
-    caption: "Infinity pool at golden hour",
+    caption: "A spacious, sunlit living room",
   },
   {
     image:
       "/img/photo-1507525428034-b723cf961d3e.jpg",
-    caption: "Steps from the shoreline",
+    caption: "Three air-conditioned bedrooms",
   },
   {
     image:
       "/img/photo-1582719508461-905c673771fd.jpg",
-    caption: "Suites with a view",
+    caption: "A fully equipped modern kitchen",
   },
   {
     image:
       "/img/photo-1571003123894-1f0594d2b5d9.jpg",
-    caption: "Private cabanas",
+    caption: "Balcony and private garden terrace",
   },
   {
     image:
       "/img/photo-1544551763-46a013bb70d5.jpg",
-    caption: "Days on the water",
+    caption: "Free private parking on-site",
   },
   {
     image:
       "/img/photo-1445019980597-93fa8acb246c.jpg",
-    caption: "Garden pathways",
+    caption: "A garden for the whole family",
   },
   {
     image:
       "/img/photo-1522798514-97ceb8c4f1c8.jpg",
-    caption: "Evenings by the fire",
+    caption: "Relaxed evenings at home",
   },
   {
     image:
       "/img/photo-1519046904884-53103b34b206.jpg",
-    caption: "The beach at dawn",
+    caption: "Your home away from home in Jalandhar",
   },
 ];
 

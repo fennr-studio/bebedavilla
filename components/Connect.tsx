@@ -3,46 +3,47 @@
 import Image from "next/image";
 import { useEffect, useReducer, useRef, useState } from "react";
 
+// NOTE: images below are placeholders — swap for real guest/villa photos.
 const POSTS = [
   {
     image:
       "/img/photo-1522056615691-da7b8106c665.jpg",
-    alt: "Snowboarder mid-air against a blue sky",
+    alt: "A guest moment at the villa",
   },
   {
     image:
       "/img/photo-1502680390469-be75c86b636f.jpg",
-    alt: "Surfer sitting on a board in clear water",
+    alt: "Relaxing in the garden",
   },
   {
     image:
       "/img/photo-1602002418082-a4443e081dd1.jpg",
-    alt: "Family enjoying the beach together",
+    alt: "Family relaxing together at the villa",
   },
   {
     image:
       "/img/photo-1540541338287-41700207dee6.jpg",
-    alt: "Resort pool by the sea",
+    alt: "Comfortable living spaces",
   },
   {
     image:
       "/img/photo-1476514525535-07fb3b4ae5f1.jpg",
-    alt: "Canoe on turquoise water",
+    alt: "A quiet corner of the villa",
   },
   {
     image:
       "/img/photo-1507525428034-b723cf961d3e.jpg",
-    alt: "Beach at golden hour",
+    alt: "The garden terrace at golden hour",
   },
   {
     image:
       "/img/photo-1523301343968-6a6ebf63c672.jpg",
-    alt: "Friends toasting drinks by the pool",
+    alt: "Friends gathering at the villa",
   },
   {
     image:
       "/img/photo-1544551763-46a013bb70d5.jpg",
-    alt: "Kayaking over clear water",
+    alt: "Free private parking on-site",
   },
 ];
 

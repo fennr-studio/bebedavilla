@@ -16,9 +16,9 @@ const body = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "VillaVista — Premium Resort Beach",
+  title: "Mere Bebe Da Villa — 3BHK Luxury Villa in Jalandhar",
   description:
-    "Enjoy a luxury experience and best moments at VillaVista, a premium beach resort with world-class rooms, dining, spa and events.",
+    "Mere Bebe Da Villa is a private, fully air-conditioned 3BHK luxury villa in Gopal Nagar, Jalandhar — 3 bedrooms, a full kitchen, garden terrace and private parking for families and groups.",
 };
 
 export default function RootLayout({

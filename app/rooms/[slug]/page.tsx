@@ -19,7 +19,11 @@ export function generateMetadata({
   params: { slug: string };
 }): Metadata {
   const room = getRoom(params.slug);
-  return { title: room ? `${room.name} — VillaVista` : "Rooms — VillaVista" };
+  return {
+    title: room
+      ? `${room.name} — Mere Bebe Da Villa`
+      : "The Villa — Mere Bebe Da Villa",
+  };
 }
 
 export default function RoomDetailPage({
@@ -90,7 +94,7 @@ export default function RoomDetailPage({
       {/* More rooms */}
       <section className="mx-auto max-w-[1100px] px-6 py-24 lg:py-32">
         <h2 className="text-center font-display text-4xl text-ink sm:text-[42px]">
-          More rooms
+          More of the villa
         </h2>
         <div className="mt-16 grid gap-x-14 gap-y-20 md:grid-cols-2">
           {moreRooms.map((other) => (

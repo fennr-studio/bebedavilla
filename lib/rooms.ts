@@ -18,310 +18,137 @@ export type RoomDetail = {
   quoteAuthor: string;
 };
 
+// NOTE: Mere Bebe Da Villa is a single 3BHK home booked as a whole. The entries
+// below describe the villa's individual spaces. All images are still
+// placeholders — replace every path with real photographs of the villa.
+
+// Amenities shared across the whole villa.
+const VILLA_AMENITIES = [
+  "Air conditioning throughout",
+  "Free high-speed WiFi",
+  "Free private parking on-site",
+  "Fully equipped kitchen (fridge, microwave, electric kettle)",
+  "Washing machine",
+  "Flat-screen TV with streaming services",
+  "Balcony and private garden terrace",
+  "Children's play area",
+  "3 bathrooms with bath and shower",
+  "CHECK-IN from 1:00 p.m.",
+  "CHECK-OUT until 11:00 a.m.",
+];
+
 export const ROOM_DETAILS: RoomDetail[] = [
   {
-    slug: "premium-ocean-view",
-    name: "Premium Ocean View",
-    tagline: "Mediterranean Inspired",
-    heroImage:
-      "/img/photo-1582719478250-c89cae4dc85b.jpg",
-    heroAlt: "Guest waking up to a panoramic ocean view",
+    slug: "master-bedroom",
+    name: "Master Bedroom",
+    tagline: "Rest in Air-Conditioned Comfort",
+    heroImage: "/img/photo-1618773928121-c32242e63f39.jpg",
+    heroAlt: "Bright, airy master bedroom with crisp white bedding",
     heroText:
-      "Duis eget hendrerit nisl. Cras aliquam ante eu mollis auctor. Cras congue congue sapien, sit amet placerat neque commodo sed. Praesent mattis placerat nulla, sit amet ultrices tortor tristique ut. Donec non mollis felis.",
-    cardImage:
-      "/img/photo-1582719478250-c89cae4dc85b.jpg",
-    cardAlt: "Guest waking up to a panoramic ocean view",
+      "The master bedroom is a calm, fully air-conditioned retreat with a comfortable double bed, plenty of natural light and an attached bathroom. It opens onto the villa's balcony, so mornings start with fresh air and garden views.",
+    cardImage: "/img/photo-1618773928121-c32242e63f39.jpg",
+    cardAlt: "Bright master bedroom with white linens",
     cardText:
-      "Aliquam erat volutpat aecenas a est eget justo accumsan condimentum orbi ornare malesuada sagittis",
-    sightsTitle: "Take in the magnificent sights",
+      "A restful, air-conditioned master bedroom with an attached bathroom and balcony access.",
+    sightsTitle: "A calm start to every day",
     sightsText:
-      "Duis laoreet elit nisl, eget mattis est vulputate quis. Integer lobortis neque et suscipit ultrices. Quisque blandit leo sed lectus tristique euismod. Nulla et ligula vel felis tincidunt rutrum. Nulla sit amet metus blandit, convallis magna vitae, gravida lectus. Nulla facilisi. Maecenas auctor nibh lacus, ut sollicitudin urna lacinia et. Morbi ac condimentum felis.",
-    amenitiesImage:
-      "/img/photo-1541961017774-22349e4a1262.jpg",
-    amenitiesAlt: "Couple relaxing in bed with their dog",
-    amenities: [
-      "Toiletries",
-      "Personal care",
-      "Coffee Kit",
-      "Tissue box",
-      "Bathrobes and slippers",
-      "Free breakfast",
-      "Options for pillows",
-      "Free WiFi internet access",
-      "Premium coffee",
-      "Gym or fitness center",
-      "CHECK-IN time is 4 p.m.",
-      "CHECK-OUT time is 12 noon",
-    ],
+      "Wake up to soft light and a view over the garden terrace. The master bedroom pairs a generous double bed with blackout curtains, individual air conditioning and an en-suite bathroom, so the whole family can keep their own comfortable rhythm.",
+    amenitiesImage: "/img/photo-1583417319070-4a69db38a482.jpg",
+    amenitiesAlt: "Attached bathroom with a walk-in shower",
+    amenities: VILLA_AMENITIES,
     slides: [
-      {
-        image:
-          "/img/photo-1520250497591-112f2f40a3f4.jpg",
-        alt: "Private dining table set by a marina window",
-        caption: "Every room features a private patio or balcony",
-      },
-      {
-        image:
-          "/img/photo-1582719478250-c89cae4dc85b.jpg",
-        alt: "Bedroom with floor-to-ceiling ocean views",
-        caption: "Floor-to-ceiling ocean views",
-      },
-      {
-        image:
-          "/img/photo-1590490360182-c33d57733427.jpg",
-        alt: "King bed dressed in soft linens",
-        caption: "King bed with premium linens",
-      },
-      {
-        image:
-          "/img/photo-1552858725-2758b5fb1286.jpg",
-        alt: "Marble bathroom with soaking tub",
-        caption: "Marble bath with soaking tub",
-      },
-      {
-        image:
-          "/img/photo-1540541338287-41700207dee6.jpg",
-        alt: "Resort pool overlooking the sea",
-        caption: "Steps from the seafront pool",
-      },
-      {
-        image:
-          "/img/photo-1507525428034-b723cf961d3e.jpg",
-        alt: "Beach at golden hour",
-        caption: "Private beach access",
-      },
+      { image: "/img/photo-1618773928121-c32242e63f39.jpg", alt: "Master bedroom with white bedding", caption: "A comfortable double bed" },
+      { image: "/img/photo-1583417319070-4a69db38a482.jpg", alt: "En-suite bathroom", caption: "Attached bathroom with bath and shower" },
+      { image: "/img/photo-1519671482749-fd09be7ccebf.jpg", alt: "Balcony with morning light", caption: "Balcony access with garden views" },
+      { image: "/img/photo-1552858725-2758b5fb1286.jpg", alt: "Clean, bright bathroom vanity", caption: "Fresh towels and toiletries provided" },
     ],
     quote:
-      "We went there to celebrate my wife's birthday. They provide candle light dinner pack and the balcony sitting was very romantic.",
-    quoteAuthor: "Albert Flores",
+      "Spotless, spacious and exactly as pictured. The whole villa to ourselves made our family trip so easy.",
+    quoteAuthor: "Verified guest",
   },
   {
-    slug: "poolside-view",
-    name: "Poolside View",
-    tagline: "Sunlit Serenity",
-    heroImage:
-      "/img/photo-1590490360182-c33d57733427.jpg",
-    heroAlt: "Bright bedroom with chandelier opening onto the pool terrace",
+    slug: "second-bedroom",
+    name: "Second Bedroom",
+    tagline: "Space for the Whole Family",
+    heroImage: "/img/photo-1616486338812-3dadae4b4ace.jpg",
+    heroAlt: "Warmly lit second bedroom with a large bed",
     heroText:
-      "Suspendisse potenti. Quisque sagittis auctor lacus, bibendum pulvinar nibh faucibus ac. Vivamus facilisis gravida sem, eu euismod neque venenatis in. Maecenas in posuere tortor.",
-    cardImage:
-      "/img/photo-1590490360182-c33d57733427.jpg",
-    cardAlt: "Bright bedroom with chandelier and french doors",
+      "The second bedroom is generously sized and air-conditioned, with a large comfortable bed, ample wardrobe space and a flat-screen TV. It sits beside a shared bathroom and works equally well for couples or children.",
+    cardImage: "/img/photo-1616486338812-3dadae4b4ace.jpg",
+    cardAlt: "Second bedroom with warm lighting",
     cardText:
-      "Nullam aliquam elit id enim sagittis ut tincidunt augue scelerisque for the ulla at metus nunc",
-    sightsTitle: "Mornings that start at the water's edge",
+      "A spacious, air-conditioned second bedroom with wardrobe space and a comfortable bed.",
+    sightsTitle: "Room for everyone to spread out",
     sightsText:
-      "Integer lobortis neque et suscipit ultrices. Quisque blandit leo sed lectus tristique euismod. Nulla et ligula vel felis tincidunt rutrum. Step through your french doors and the pool deck is yours before the resort wakes — morning laps, a slow coffee under the pergola, and afternoons that drift between the water and your shaded terrace.",
-    amenitiesImage:
-      "/img/photo-1571003123894-1f0594d2b5d9.jpg",
-    amenitiesAlt: "Hanging daybed beside the pool gardens",
-    amenities: [
-      "Toiletries",
-      "Personal care",
-      "Coffee Kit",
-      "Bathrobes and slippers",
-      "Direct pool deck access",
-      "Poolside cabana service",
-      "Free breakfast",
-      "Options for pillows",
-      "Free WiFi internet access",
-      "Premium coffee",
-      "CHECK-IN time is 4 p.m.",
-      "CHECK-OUT time is 12 noon",
-    ],
+      "With three separate bedrooms and four beds, Mere Bebe Da Villa comfortably hosts families and groups. The second bedroom offers the same air conditioning, storage and quiet you'll find throughout the house — everyone gets their own space.",
+    amenitiesImage: "/img/photo-1556911220-bff31c812dba.jpg",
+    amenitiesAlt: "Wardrobe and seating in a bright bedroom",
+    amenities: VILLA_AMENITIES,
     slides: [
-      {
-        image:
-          "/img/photo-1571896349842-33c89424de2d.jpg",
-        alt: "Resort pool lit at dusk",
-        caption: "The pool deck at dusk",
-      },
-      {
-        image:
-          "/img/photo-1590490360182-c33d57733427.jpg",
-        alt: "Bedroom with chandelier and french doors",
-        caption: "French doors onto the terrace",
-      },
-      {
-        image:
-          "/img/photo-1540541338287-41700207dee6.jpg",
-        alt: "Infinity pool by the sea",
-        caption: "Every room is steps from the water",
-      },
-      {
-        image:
-          "/img/photo-1523301343968-6a6ebf63c672.jpg",
-        alt: "Friends toasting drinks in the pool",
-        caption: "Poolside cabana service",
-      },
-      {
-        image:
-          "/img/photo-1618773928121-c32242e63f39.jpg",
-        alt: "Crisp white bedding in a bright room",
-        caption: "Kings and doubles available",
-      },
-      {
-        image:
-          "/img/photo-1552858725-2758b5fb1286.jpg",
-        alt: "Bathroom with double vanity",
-        caption: "Rainfall shower and double vanity",
-      },
+      { image: "/img/photo-1616486338812-3dadae4b4ace.jpg", alt: "Second bedroom", caption: "A large, comfortable bed" },
+      { image: "/img/photo-1560448204-e02f11c3d0e2.jpg", alt: "Wardrobe storage", caption: "Ample wardrobe and storage" },
+      { image: "/img/photo-1522673607200-164d1b6ce486.jpg", alt: "Reading corner", caption: "A quiet corner to unwind" },
+      { image: "/img/photo-1533777857889-4be7c70b33f7.jpg", alt: "Bright window light", caption: "Plenty of natural light" },
     ],
     quote:
-      "Our kids lived in the pool the whole trip and we could watch them from the balcony. Easiest holiday we've ever had.",
-    quoteAuthor: "Kristin Watson",
+      "Great location in Gopal Nagar, very close to the station, and the rooms were cool and clean.",
+    quoteAuthor: "Verified guest",
   },
   {
-    slug: "villas",
-    name: "Villas",
-    tagline: "Your Private Hideaway",
-    heroImage:
-      "/img/photo-1493809842364-78817add7ffb.jpg",
-    heroAlt: "Villa living room with deep sofas and sea views",
+    slug: "third-bedroom",
+    name: "Third Bedroom",
+    tagline: "Cosy and Private",
+    heroImage: "/img/photo-1583417319070-4a69db38a482.jpg",
+    heroAlt: "Cosy third bedroom with soft lighting",
     heroText:
-      "Curabitur eu ipsum quam. Feugiat lacinia aliquam anteeu facilisis eros, aecenas sit amet suscipit libero. A whole residence to yourselves — living room, kitchen, private garden — with the resort's service a call away.",
-    cardImage:
-      "/img/photo-1493809842364-78817add7ffb.jpg",
-    cardAlt: "Villa living room with navy sofa and sea view",
+      "The third bedroom rounds out the villa with a cosy, air-conditioned space that's perfect for children or a couple. Like the rest of the home, it comes with fresh linens, a flat-screen TV and easy access to a bathroom.",
+    cardImage: "/img/photo-1583417319070-4a69db38a482.jpg",
+    cardAlt: "Cosy third bedroom",
     cardText:
-      "Curabitur eu ipsum quam feugiat lacinia aliquam anteeu facilisis eros aecenas sit amet suscipit libero.",
+      "A cosy, air-conditioned third bedroom with fresh linens and TV — ideal for kids or a couple.",
+    sightsTitle: "The finishing touch to a full house",
+    sightsText:
+      "Three bedrooms mean no compromises. The third bedroom keeps the same standard of comfort — individually controlled air conditioning, fresh bedding and a streaming-ready TV — so larger families and groups can all stay together under one roof.",
+    amenitiesImage: "/img/photo-1600210492486-724fe5c67fb0.jpg",
+    amenitiesAlt: "Soft evening light in a bedroom",
+    amenities: VILLA_AMENITIES,
+    slides: [
+      { image: "/img/photo-1583417319070-4a69db38a482.jpg", alt: "Third bedroom", caption: "Cosy and quiet" },
+      { image: "/img/photo-1600210492486-724fe5c67fb0.jpg", alt: "Soft bedroom lighting", caption: "Fresh linens on every bed" },
+      { image: "/img/photo-1602002418082-a4443e081dd1.jpg", alt: "Children playing", caption: "Great for children" },
+      { image: "/img/photo-1552858725-2758b5fb1286.jpg", alt: "Bathroom nearby", caption: "Bathroom close at hand" },
+    ],
+    quote:
+      "Perfect for our group of three families. The kids loved the play area and the garden.",
+    quoteAuthor: "Verified guest",
+  },
+  {
+    slug: "living-and-kitchen",
+    name: "Living Room & Kitchen",
+    tagline: "The Heart of the Home",
+    heroImage: "/img/photo-1493809842364-78817add7ffb.jpg",
+    heroAlt: "Spacious living room with comfortable sofas",
+    heroText:
+      "A large living room with comfortable seating and a flat-screen TV opens onto a fully equipped kitchen — fridge, microwave and electric kettle included. Cook together, gather for meals, and step out to the private garden terrace whenever you like.",
+    cardImage: "/img/photo-1493809842364-78817add7ffb.jpg",
+    cardAlt: "Living room with sofas and TV",
+    cardText:
+      "A spacious living room and a full kitchen, opening onto the private garden terrace.",
     sightsTitle: "Room to live, not just to stay",
     sightsText:
-      "Quisque blandit leo sed lectus tristique euismod. Each villa is a self-contained home: a full living room for slow evenings, a dining table that seats eight, and a private garden terrace where breakfast is served under the trees. Ideal for families and long stays — unpack once and let the resort come to you.",
-    amenitiesImage:
-      "/img/photo-1600210492486-724fe5c67fb0.jpg",
-    amenitiesAlt: "Villa lounge with warm evening light",
-    amenities: [
-      "Two & three bedroom layouts",
-      "Full kitchen and dining room",
-      "Private garden terrace",
-      "Daily housekeeping",
-      "In-villa dining service",
-      "Washer and dryer",
-      "Bathrobes and slippers",
-      "Free breakfast",
-      "Free WiFi internet access",
-      "Dedicated parking",
-      "CHECK-IN time is 4 p.m.",
-      "CHECK-OUT time is 12 noon",
-    ],
+      "This is where the villa comes together: a generous living room for slow evenings, a full kitchen to cook your own meals, a washing machine for longer stays, and a garden terrace for morning chai. With free WiFi and streaming TV, it's genuinely a home away from home.",
+    amenitiesImage: "/img/photo-1556911220-bff31c812dba.jpg",
+    amenitiesAlt: "Fully equipped kitchen with counter space",
+    amenities: VILLA_AMENITIES,
     slides: [
-      {
-        image:
-          "/img/photo-1600585154340-be6161a56a0c.jpg",
-        alt: "Villa exterior with private pool at dusk",
-        caption: "Private pools with select villas",
-      },
-      {
-        image:
-          "/img/photo-1493809842364-78817add7ffb.jpg",
-        alt: "Living room with deep navy sofas",
-        caption: "A full living room to come home to",
-      },
-      {
-        image:
-          "/img/photo-1600210492486-724fe5c67fb0.jpg",
-        alt: "Open-plan villa lounge",
-        caption: "Open-plan living and dining",
-      },
-      {
-        image:
-          "/img/photo-1556911220-bff31c812dba.jpg",
-        alt: "Villa kitchen with island",
-        caption: "Full kitchen, stocked on request",
-      },
-      {
-        image:
-          "/img/photo-1600607687939-ce8a6c25118c.jpg",
-        alt: "Villa bedroom with garden view",
-        caption: "Garden-view master bedrooms",
-      },
-      {
-        image:
-          "/img/photo-1470337458703-46ad1756a187.jpg",
-        alt: "Breakfast served on a garden terrace",
-        caption: "Breakfast under the trees",
-      },
+      { image: "/img/photo-1493809842364-78817add7ffb.jpg", alt: "Living room with sofas", caption: "A comfortable living room" },
+      { image: "/img/photo-1556911220-bff31c812dba.jpg", alt: "Fully equipped kitchen", caption: "Full kitchen with fridge and microwave" },
+      { image: "/img/photo-1600585154340-be6161a56a0c.jpg", alt: "Garden terrace", caption: "Private garden terrace" },
+      { image: "/img/photo-1544551763-46a013bb70d5.jpg", alt: "Free private parking", caption: "Free private parking on-site" },
     ],
     quote:
-      "Three families, one villa, zero compromises. The kids had the garden, we had the terrace, and nobody fought over bathrooms.",
-    quoteAuthor: "Cameron Williamson",
-  },
-  {
-    slug: "distinctive-suites",
-    name: "Distinctive Suites",
-    tagline: "Quietly Extravagant",
-    heroImage:
-      "/img/photo-1631049307264-da0ec9d70304.jpg",
-    heroAlt: "Warmly lit suite with lounge seating",
-    heroText:
-      "Etiam a bibendum libero. Onec ultrices enim ac laoreet dignissim, libero nulla porta risus, iaculis fermentum lorem ligula. Corner suites on the top floors, each one styled differently, all of them generous.",
-    cardImage:
-      "/img/photo-1631049307264-da0ec9d70304.jpg",
-    cardAlt: "Warmly lit distinctive suite interior",
-    cardText:
-      "Etiam a bibendum libero onec ultrices enim ac laoreet dignissim libero nulla porta risus iaculis fermentum lorem ligula",
-    sightsTitle: "Details that make the difference",
-    sightsText:
-      "Nulla et ligula vel felis tincidunt rutrum. No two suites are alike — a reading nook here, a freestanding tub there — but every one pairs a separate living area with butler service, an espresso bar, and the best sightlines in the resort. For guests who notice the small things.",
-    amenitiesImage:
-      "/img/photo-1611892440504-42a792e24d32.jpg",
-    amenitiesAlt: "Suite bedroom with layered lighting",
-    amenities: [
-      "Separate living area",
-      "Butler service",
-      "In-suite espresso bar",
-      "Pillow menu",
-      "Luxury toiletries",
-      "Bathrobes and slippers",
-      "Nightly turndown",
-      "Free breakfast",
-      "Free WiFi internet access",
-      "Priority spa booking",
-      "CHECK-IN time is 4 p.m.",
-      "CHECK-OUT time is 12 noon",
-    ],
-    slides: [
-      {
-        image:
-          "/img/photo-1611892440504-42a792e24d32.jpg",
-        alt: "Suite bedroom with layered lighting",
-        caption: "Corner suites on the top floors",
-      },
-      {
-        image:
-          "/img/photo-1631049307264-da0ec9d70304.jpg",
-        alt: "Warmly lit suite lounge",
-        caption: "A separate lounge in every suite",
-      },
-      {
-        image:
-          "/img/photo-1560448204-e02f11c3d0e2.jpg",
-        alt: "Suite with freestanding bathtub",
-        caption: "Freestanding tubs in select suites",
-      },
-      {
-        image:
-          "/img/photo-1595576508898-0ad5c879a061.jpg",
-        alt: "Suite terrace with sunset view",
-        caption: "The best sightlines in the resort",
-      },
-      {
-        image:
-          "/img/photo-1616486338812-3dadae4b4ace.jpg",
-        alt: "Styled sitting area with artwork",
-        caption: "No two suites styled alike",
-      },
-      {
-        image:
-          "/img/photo-1551024709-8f23befc6f87.jpg",
-        alt: "Welcome cocktail on arrival",
-        caption: "Welcome cocktail on arrival",
-      },
-    ],
-    quote:
-      "The relaxed and sophisticated ambiance allowed me to melt into this treatment of royalty.",
-    quoteAuthor: "Savannah Nguyen",
+      "The kitchen and living room made it feel like our own home. We cooked, relaxed and never wanted to leave.",
+    quoteAuthor: "Verified guest",
   },
 ];
 

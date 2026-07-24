@@ -7,16 +7,14 @@ import Logo from "@/components/Logo";
 import { SOCIALS } from "@/components/Footer";
 
 const MENU_LEFT = [
-  { label: "Stay", href: "/rooms" },
-  { label: "Eat & Drink", href: "/dining" },
-  { label: "Spa & Wellness", href: "/spa" },
-  { label: "Weddings", href: "/weddings" },
+  { label: "The Villa", href: "/rooms" },
+  { label: "Amenities", href: "/rooms" },
+  { label: "Gallery", href: "/gallery" },
 ];
 const MENU_RIGHT = [
-  { label: "Meeting & Events", href: "/meetings" },
-  { label: "Packages", href: "/packages" },
-  { label: "Gallery", href: "/gallery" },
-  { label: "What's On", href: "/events" },
+  { label: "About", href: "/about" },
+  { label: "Location", href: "/contact" },
+  { label: "Book Now", href: "/reservations" },
 ];
 
 function MenuList({
@@ -80,7 +78,7 @@ export default function MenuOverlay({ onClose }: { onClose: () => void }) {
       <div className="relative flex min-h-full flex-col">
         {/* Top bar — mirrors the site header */}
         <div className="mx-auto flex w-full max-w-[1400px] items-center justify-between px-6 py-6 lg:px-12">
-          <a href="#" aria-label="VillaVista home" className="opacity-40">
+          <a href="#" aria-label="Mere Bebe Da Villa home" className="opacity-40">
             <Logo />
           </a>
 
@@ -127,9 +125,9 @@ export default function MenuOverlay({ onClose }: { onClose: () => void }) {
             <div className="text-sm text-cream/90">
               <p className="font-semibold text-white">Find us</p>
               <p className="mt-5 max-w-xs leading-relaxed">
-                The VillaVista resort, 4 Carriellen Lane,
+                Mere Bebe Da Villa, N-556, Gopal Nagar
                 <br />
-                Las Vegas,nv, 89110, United States
+                (near Ravidas Mandir), Jalandhar, Punjab 144001
               </p>
               <a
                 href="#"
@@ -141,25 +139,20 @@ export default function MenuOverlay({ onClose }: { onClose: () => void }) {
           </div>
 
           <div className="flex flex-col justify-between gap-16 lg:pl-[16%]">
-            <MenuList items={MENU_RIGHT} startAt={5} onClose={onClose} />
+            <MenuList items={MENU_RIGHT} startAt={4} onClose={onClose} />
 
             <div>
               <div className="flex flex-wrap gap-x-10 gap-y-4 text-sm">
                 <div>
-                  <p className="text-cream/60">Telephone:</p>
-                  <a href="tel:8005438544" className="mt-1 block text-white hover:text-coral">
-                    800 543 8544
+                  {/* TODO: replace with the villa's real booking phone number */}
+                  <p className="text-cream/60">Bookings:</p>
+                  <a href="tel:+91XXXXXXXXXX" className="mt-1 block text-white hover:text-coral">
+                    +91 XXXXX XXXXX
                   </a>
                 </div>
                 <div className="border-l border-cream/20 pl-10">
-                  <p className="text-cream/60">Telephone:</p>
-                  <a href="tel:4805439843" className="mt-1 block text-white hover:text-coral">
-                    480 543 9843
-                  </a>
-                </div>
-                <div className="border-l border-cream/20 pl-10">
-                  <p className="text-cream/60">Fax:</p>
-                  <p className="mt-1 text-white">800 543 6543</p>
+                  <p className="text-cream/60">Nearest station:</p>
+                  <p className="mt-1 text-white">Jalandhar City — 2.4 km</p>
                 </div>
               </div>
 

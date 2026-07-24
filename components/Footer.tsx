@@ -2,23 +2,17 @@ import Link from "next/link";
 import Logo from "@/components/Logo";
 
 const NAV_1 = [
-  { label: "Rooms", href: "/rooms" },
-  { label: "Dining", href: "/dining" },
-  { label: "Spa & Wellness", href: "/spa" },
-  { label: "Weddings", href: "/weddings" },
-  { label: "Meetings & Events", href: "/meetings" },
-  { label: "Packages", href: "/packages" },
+  { label: "The Villa", href: "/rooms" },
+  { label: "Amenities", href: "/rooms" },
   { label: "Gallery", href: "/gallery" },
+  { label: "Book now", href: "/reservations" },
 ];
 
 const NAV_2 = [
   { label: "About", href: "/about" },
   { label: "Contact us", href: "/contact" },
-  { label: "Careers", href: "/contact" },
+  { label: "Location", href: "/contact" },
   { label: "FAQs", href: "/contact" },
-  { label: "News", href: "/events" },
-  { label: "Privacy policy", href: "#" },
-  { label: "Sitemap", href: "/sitemap" },
 ];
 
 export const SOCIALS = [
@@ -56,13 +50,13 @@ export default function Footer() {
         <div>
           <Logo />
           <address className="mt-8 text-sm not-italic leading-relaxed text-cream/80">
-            The VillaVista resort
+            Mere Bebe Da Villa
             <br />
-            4 Carriellen Lane,
+            N-556, Gopal Nagar (near Ravidas Mandir),
             <br />
-            Las Vegas, NV 89110
+            Jalandhar, Punjab 144001
             <br />
-            United States
+            India
           </address>
           <div className="mt-6 flex items-center gap-5">
             {SOCIALS.map((social) => (
@@ -108,20 +102,18 @@ export default function Footer() {
         {/* Contact */}
         <div className="space-y-6 text-sm">
           <div>
-            <p className="text-cream/60">Telephone:</p>
-            <a href="tel:8005438544" className="mt-1 block hover:text-coral">
-              800 543 8544
+            {/* TODO: replace with the villa's real booking phone number */}
+            <p className="text-cream/60">Bookings &amp; enquiries:</p>
+            <a href="tel:+91XXXXXXXXXX" className="mt-1 block hover:text-coral">
+              +91 XXXXX XXXXX
             </a>
           </div>
           <div>
-            <p className="text-cream/60">Telephone:</p>
-            <a href="tel:4805439843" className="mt-1 block hover:text-coral">
-              480 543 9843
-            </a>
-          </div>
-          <div>
-            <p className="text-cream/60">Fax:</p>
-            <p className="mt-1">800 543 6543</p>
+            <p className="text-cream/60">Getting here:</p>
+            <p className="mt-1 text-cream/85">
+              2.4 km from Jalandhar Railway Station · 20 km from Adampur Airport
+              (paid pickup available)
+            </p>
           </div>
         </div>
       </div>
@@ -129,7 +121,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1100px] px-6 pb-10">
         <hr className="border-cream/15" />
         <div className="flex flex-col justify-between gap-2 pt-6 text-xs text-cream/60 sm:flex-row">
-          <p>© Copyright 2026 VillaVista beach and resort</p>
+          <p>© Copyright 2026 Mere Bebe Da Villa, Jalandhar</p>
           <p>Made with Next.js</p>
         </div>
       </div>

@@ -12,269 +12,59 @@ type GalleryCategory = {
   slides: GallerySlide[];
 };
 
+// NOTE: every image below is still a placeholder — replace each path with real
+// photographs of Mere Bebe Da Villa.
 const CATEGORIES: GalleryCategory[] = [
   {
-    name: "The resort",
-    cover:
-      "/img/photo-1571003123894-1f0594d2b5d9.jpg",
-    coverAlt: "Hanging daybed overlooking palms and hills",
+    name: "Bedrooms",
+    cover: "/img/photo-1618773928121-c32242e63f39.jpg",
+    coverAlt: "Bright master bedroom with white bedding",
     slides: [
-      {
-        image:
-          "/img/photo-1571003123894-1f0594d2b5d9.jpg",
-        alt: "Hanging daybed with champagne service",
-        caption: "The garden daybeds",
-      },
-      {
-        image:
-          "/img/photo-1540541338287-41700207dee6.jpg",
-        alt: "Infinity pool beside the sea",
-        caption: "The seafront pool",
-      },
-      {
-        image:
-          "/img/photo-1571896349842-33c89424de2d.jpg",
-        alt: "Resort walkway lit at dusk",
-        caption: "The grounds at dusk",
-      },
-      {
-        image:
-          "/img/photo-1507525428034-b723cf961d3e.jpg",
-        alt: "Beach at golden hour",
-        caption: "Our private beach",
-      },
-      {
-        image:
-          "/img/photo-1470337458703-46ad1756a187.jpg",
-        alt: "Garden terrace with morning coffee",
-        caption: "Garden terraces",
-      },
-      {
-        image:
-          "/img/photo-1476514525535-07fb3b4ae5f1.jpg",
-        alt: "Canoe on turquoise water",
-        caption: "The lagoon",
-      },
+      { image: "/img/photo-1618773928121-c32242e63f39.jpg", alt: "Master bedroom", caption: "The master bedroom" },
+      { image: "/img/photo-1616486338812-3dadae4b4ace.jpg", alt: "Second bedroom", caption: "The second bedroom" },
+      { image: "/img/photo-1583417319070-4a69db38a482.jpg", alt: "Third bedroom", caption: "The third bedroom" },
+      { image: "/img/photo-1600210492486-724fe5c67fb0.jpg", alt: "Bedroom with soft lighting", caption: "Air conditioning in every room" },
+      { image: "/img/photo-1552858725-2758b5fb1286.jpg", alt: "Attached bathroom", caption: "Attached bathrooms" },
+      { image: "/img/photo-1533777857889-4be7c70b33f7.jpg", alt: "Bright bedroom window", caption: "Plenty of natural light" },
     ],
   },
   {
-    name: "Rooms",
-    cover:
-      "/img/photo-1590490360182-c33d57733427.jpg",
-    coverAlt: "Bright bedroom with chandelier and french doors",
+    name: "Living & Kitchen",
+    cover: "/img/photo-1493809842364-78817add7ffb.jpg",
+    coverAlt: "Spacious living room with comfortable sofas",
     slides: [
-      {
-        image:
-          "/img/photo-1590490360182-c33d57733427.jpg",
-        alt: "Bedroom with chandelier and french doors",
-        caption: "Poolside View king",
-      },
-      {
-        image:
-          "/img/photo-1582719478250-c89cae4dc85b.jpg",
-        alt: "Room with panoramic ocean view",
-        caption: "Premium Ocean View",
-      },
-      {
-        image:
-          "/img/photo-1493809842364-78817add7ffb.jpg",
-        alt: "Villa living room",
-        caption: "Villa living room",
-      },
-      {
-        image:
-          "/img/photo-1631049307264-da0ec9d70304.jpg",
-        alt: "Warmly lit suite",
-        caption: "Distinctive Suite",
-      },
-      {
-        image:
-          "/img/photo-1611892440504-42a792e24d32.jpg",
-        alt: "Suite bedroom with layered lighting",
-        caption: "Suite bedroom",
-      },
-      {
-        image:
-          "/img/photo-1552858725-2758b5fb1286.jpg",
-        alt: "Marble bathroom with soaking tub",
-        caption: "Marble baths",
-      },
+      { image: "/img/photo-1493809842364-78817add7ffb.jpg", alt: "Living room with sofas", caption: "The living room" },
+      { image: "/img/photo-1556911220-bff31c812dba.jpg", alt: "Fully equipped kitchen", caption: "A full kitchen" },
+      { image: "/img/photo-1520250497591-112f2f40a3f4.jpg", alt: "Dining area", caption: "Room to dine together" },
+      { image: "/img/photo-1560448204-e02f11c3d0e2.jpg", alt: "Comfortable seating", caption: "Relaxed evenings in" },
+      { image: "/img/photo-1551024506-0bccd828d307.jpg", alt: "Coffee and tea corner", caption: "Tea and coffee on hand" },
+      { image: "/img/photo-1522673607200-164d1b6ce486.jpg", alt: "Reading nook", caption: "A cosy corner to unwind" },
     ],
   },
   {
-    name: "The Villa Siesta Club",
-    cover:
-      "/img/photo-1533777857889-4be7c70b33f7.jpg",
-    coverAlt: "Waterside dining terrace at dusk",
+    name: "Garden & Terrace",
+    cover: "/img/photo-1600585154340-be6161a56a0c.jpg",
+    coverAlt: "Private garden terrace at dusk",
     slides: [
-      {
-        image:
-          "/img/photo-1533777857889-4be7c70b33f7.jpg",
-        alt: "Waterside dining terrace at dusk",
-        caption: "The terrace at dusk",
-      },
-      {
-        image:
-          "/img/photo-1414235077428-338989a2e8c0.jpg",
-        alt: "Guests dining outdoors",
-        caption: "Long-table dinners",
-      },
-      {
-        image:
-          "/img/photo-1551024709-8f23befc6f87.jpg",
-        alt: "Craft cocktail with herbs",
-        caption: "The cocktail program",
-      },
-      {
-        image:
-          "/img/photo-1528207776546-365bb710ee93.jpg",
-        alt: "Pancakes with strawberries",
-        caption: "Weekend brunch",
-      },
-      {
-        image:
-          "/img/photo-1554118811-1e0d58224f24.jpg",
-        alt: "Cafe interior",
-        caption: "Siesta Grill",
-      },
-      {
-        image:
-          "/img/photo-1467003909585-2f8a72700288.jpg",
-        alt: "Grilled catch of the day",
-        caption: "Catch of the day",
-      },
+      { image: "/img/photo-1600585154340-be6161a56a0c.jpg", alt: "Garden terrace", caption: "The private garden terrace" },
+      { image: "/img/photo-1519671482749-fd09be7ccebf.jpg", alt: "Balcony with string lights", caption: "Balcony evenings" },
+      { image: "/img/photo-1445019980597-93fa8acb246c.jpg", alt: "Garden pathway", caption: "A green space for the family" },
+      { image: "/img/photo-1470225620780-dba8ba36b745.jpg", alt: "Morning tea outdoors", caption: "Morning chai in the garden" },
+      { image: "/img/photo-1602002418082-a4443e081dd1.jpg", alt: "Children playing", caption: "Children's play area" },
+      { image: "/img/photo-1529156069898-49953e39b3ac.jpg", alt: "Family gathering outdoors", caption: "Space for everyone" },
     ],
   },
   {
-    name: "Spa & Pools",
-    cover:
-      "/img/photo-1583416750470-965b2707b355.jpg",
-    coverAlt: "Wooden sauna interior",
+    name: "Around the Villa",
+    cover: "/img/photo-1571896349842-33c89424de2d.jpg",
+    coverAlt: "The villa lit in the evening",
     slides: [
-      {
-        image:
-          "/img/photo-1583416750470-965b2707b355.jpg",
-        alt: "Wooden sauna interior",
-        caption: "The cedar sauna",
-      },
-      {
-        image:
-          "/img/photo-1544161515-4ab6ce6db874.jpg",
-        alt: "Guests with cucumber eye treatments",
-        caption: "Treatment lounges",
-      },
-      {
-        image:
-          "/img/photo-1570172619644-dfd03ed5d881.jpg",
-        alt: "Flower petal milk bath",
-        caption: "Botanical baths",
-      },
-      {
-        image:
-          "/img/photo-1583417319070-4a69db38a482.jpg",
-        alt: "Group spa day in robes",
-        caption: "Group spa days",
-      },
-      {
-        image:
-          "/img/photo-1540555700478-4be289fbecef.jpg",
-        alt: "Guest in a robe with tea",
-        caption: "The relaxation room",
-      },
-      {
-        image:
-          "/img/photo-1540541338287-41700207dee6.jpg",
-        alt: "Pool by the sea",
-        caption: "The seafront pool",
-      },
-    ],
-  },
-  {
-    name: "Meeting & Events",
-    cover:
-      "/img/photo-1517502884422-41eaead166d4.jpg",
-    coverAlt: "Conference room with a long table and glass walls",
-    slides: [
-      {
-        image:
-          "/img/photo-1517502884422-41eaead166d4.jpg",
-        alt: "Conference room with glass walls",
-        caption: "The boardroom",
-      },
-      {
-        image:
-          "/img/photo-1497366811353-6870744d04b2.jpg",
-        alt: "Light-filled venue with staircase",
-        caption: "The atrium",
-      },
-      {
-        image:
-          "/img/photo-1497366216548-37526070297c.jpg",
-        alt: "Lounge meeting space",
-        caption: "Breakout lounges",
-      },
-      {
-        image:
-          "/img/photo-1552664730-d307ca884978.jpg",
-        alt: "Team in a workshop",
-        caption: "Workshops & retreats",
-      },
-      {
-        image:
-          "/img/photo-1529156069898-49953e39b3ac.jpg",
-        alt: "Outdoor gathering",
-        caption: "Garden receptions",
-      },
-      {
-        image:
-          "/img/photo-1519671482749-fd09be7ccebf.jpg",
-        alt: "Courtyard with string lights",
-        caption: "Evening events",
-      },
-    ],
-  },
-  {
-    name: "Weddings",
-    cover:
-      "/img/photo-1465495976277-4387d4b0b4c6.jpg",
-    coverAlt: "Wedding arch with flowers against greenery",
-    slides: [
-      {
-        image:
-          "/img/photo-1519167758481-83f550bb49b3.jpg",
-        alt: "Ballroom set for a ceremony",
-        caption: "Orangedale Ballroom",
-      },
-      {
-        image:
-          "/img/photo-1465495976277-4387d4b0b4c6.jpg",
-        alt: "Floral wedding arch",
-        caption: "Garden ceremonies",
-      },
-      {
-        image:
-          "/img/photo-1519741497674-611481863552.jpg",
-        alt: "Couple in the gardens",
-        caption: "The garden bridge",
-      },
-      {
-        image:
-          "/img/photo-1464366400600-7168b8af9bc3.jpg",
-        alt: "Gazebo dressed for a wedding",
-        caption: "The gazebo",
-      },
-      {
-        image:
-          "/img/photo-1511285560929-80b456fea0bc.jpg",
-        alt: "Newlyweds at a beach ceremony",
-        caption: "Beachside vows",
-      },
-      {
-        image:
-          "/img/photo-1530023367847-a683933f4172.jpg",
-        alt: "Wedding party with heart balloons",
-        caption: "The send-off",
-      },
+      { image: "/img/photo-1571896349842-33c89424de2d.jpg", alt: "Villa exterior at dusk", caption: "The villa at dusk" },
+      { image: "/img/photo-1544551763-46a013bb70d5.jpg", alt: "Private parking", caption: "Free private parking" },
+      { image: "/img/photo-1573843981267-be1999ff37cd.jpg", alt: "The neighbourhood", caption: "Quiet Gopal Nagar" },
+      { image: "/img/photo-1514362545857-3bc16c4c7d1b.jpg", alt: "Street near the villa", caption: "2.4 km from the railway station" },
+      { image: "/img/photo-1523301343968-6a6ebf63c672.jpg", alt: "Guests relaxing together", caption: "Made for families and groups" },
+      { image: "/img/photo-1555244162-803834f70033.jpg", alt: "Comfortable interiors", caption: "A true home away from home" },
     ],
   },
 ];
